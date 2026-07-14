@@ -399,6 +399,41 @@ button:focus-visible {
     overflow: hidden;
 }
 
+/* Portrait specimen plates for vertical koi photos */
+.learn-split__figure {
+    width: fit-content;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.learn-split__media--portrait {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: auto;
+    max-width: 22rem;
+    background: #e8f0f5;
+    overflow: hidden;
+}
+
+.learn-split__media--portrait.is-placeholder {
+    min-height: 28rem;
+}
+
+.learn-split__media--portrait .learn-split__img {
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: min(70vh, 36rem);
+    object-fit: contain;
+}
+
+@media (min-width: 768px) {
+    .learn-split__media--portrait {
+        max-width: 26rem;
+    }
+}
+
 .learn-split__img.is-missing {
     display: none;
 }
