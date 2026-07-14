@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="RDS project portfolio — featured koi pond and landscaping builds across the Philippines.">
+    <title>Portfolio | RDS Koi and Bonsai Center</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'rds-bg': '#F9F8F6',
+                        'rds-green': '#2A431F',
+                        'rds-text': '#1A1A1A'
+                    },
+                    fontFamily: {
+                        'serif': ['"Playfair Display"', 'serif'],
+                        'sans': ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body class="bg-rds-bg text-rds-text font-sans antialiased">
+
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <header>
+        <nav class="fixed w-full top-0 px-8 py-4 flex justify-between items-center z-50 bg-[#F9F8F6]/90 backdrop-blur-sm border-b border-gray-200" aria-label="Main navigation">
+            <a href="index.html" class="flex items-center gap-4">
+                <img src="assets/rds-logo.jpg" alt="RDS Logo" class="h-12 w-12 object-cover rounded-full border border-gray-300">
+                <span class="font-serif font-semibold text-lg tracking-wider">RDS KOI & BONSAI</span>
+            </a>
+            <div class="hidden md:flex gap-12 text-sm tracking-widest uppercase">
+                <a href="index.html" class="hover:text-rds-green transition-colors">Home</a>
+                <a href="services.html" class="hover:text-rds-green transition-colors">Services</a>
+                <a href="portfolio.html" class="nav-link-active hover:text-rds-green transition-colors">Portfolio</a>
+                <a href="learn.html" class="hover:text-rds-green transition-colors">Learn</a>
+                <a href="about.html" class="hover:text-rds-green transition-colors">About</a>
+                <a href="contact.html" class="hover:text-rds-green transition-colors">Contact</a>
+            </div>
+            <button type="button" class="nav-toggle md:hidden" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+            </button>
+        </nav>
+        <div id="mobile-nav" class="mobile-nav md:hidden" aria-hidden="true">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="learn.html">Learn</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="page-hero px-8 md:px-24 max-w-7xl mx-auto text-center">
+            <span class="uppercase tracking-widest text-sm text-gray-500 mb-4 block">Portfolio</span>
+            <h1 class="font-serif text-4xl md:text-5xl mb-6">Featured Projects</h1>
+            <p class="font-light text-gray-600 max-w-2xl mx-auto leading-relaxed">
+                A selection of custom pond, filtration, and landscaping work completed for clients across the Philippines.
+            </p>
+        </section>
+
+        <section class="pb-24 px-8 md:px-24">
+            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12">
+                <article class="gallery-item pb-4" tabindex="0" role="button" aria-label="View Hundred Islands National Park project"
+                    data-project-title="Hundred Islands National Park"
+                    data-project-location="Alaminos City, Pangasinan"
+                    data-project-images='["assets/projects/hundred-islands/hundred-islands-1.jpg","assets/projects/hundred-islands/hundred-islands-2.jpg","assets/projects/hundred-islands/hundred-islands-3.jpg","assets/projects/hundred-islands/hundred-islands-4.jpg","assets/projects/hundred-islands/hundred-islands-5.jpg","assets/projects/hundred-islands/hundred-islands-6.jpg","assets/projects/hundred-islands/hundred-islands-7.jpg","assets/projects/hundred-islands/hundred-islands-8.jpg"]'>
+                    <div class="h-96 overflow-hidden mb-6 bg-gray-100">
+                        <img src="assets/projects/hundred-islands/hundred-islands-1.jpg" class="w-full h-full object-cover gallery-img" alt="Hundred Islands National Park water feature" loading="lazy">
+                    </div>
+                    <h2 class="font-serif text-xl mb-2">Hundred Islands National Park</h2>
+                    <p class="text-sm text-gray-500 uppercase tracking-widest">Alaminos City, Pangasinan</p>
+                </article>
+
+                <article class="gallery-item pb-4 md:mt-12" tabindex="0" role="button" aria-label="View Premium Ecosystem Build project"
+                    data-project-title="Premium Ecosystem Build"
+                    data-project-location="Alabang"
+                    data-project-images='["https://images.unsplash.com/photo-1525498128493-380d1990a112?q=80&w=1200&auto=format&fit=crop"]'>
+                    <div class="h-96 overflow-hidden mb-6 bg-gray-100">
+                        <img src="https://images.unsplash.com/photo-1525498128493-380d1990a112?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover gallery-img" alt="Premium ecosystem pond build" loading="lazy">
+                    </div>
+                    <h2 class="font-serif text-xl mb-2">Premium Ecosystem Build</h2>
+                    <p class="text-sm text-gray-500 uppercase tracking-widest">Alabang</p>
+                </article>
+
+                <article class="gallery-item pb-4" tabindex="0" role="button" aria-label="View High-Capacity Filtration project"
+                    data-project-title="High-Capacity Filtration"
+                    data-project-location="Forbes Park"
+                    data-project-images='["https://images.unsplash.com/photo-1583345437812-70b9eb2ce61e?q=80&w=1200&auto=format&fit=crop"]'>
+                    <div class="h-96 overflow-hidden mb-6 bg-gray-100">
+                        <img src="https://images.unsplash.com/photo-1583345437812-70b9eb2ce61e?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover gallery-img" alt="High-capacity filtration installation" loading="lazy">
+                    </div>
+                    <h2 class="font-serif text-xl mb-2">High-Capacity Filtration</h2>
+                    <p class="text-sm text-gray-500 uppercase tracking-widest">Forbes Park</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-100 pt-16 pb-12 px-8 flex flex-col items-center border-t border-gray-200">
+        <img src="assets/rds-banner.jpg" alt="RDS Koi and Bonsai Center banner" class="max-w-2xl w-full h-auto object-contain mb-12 shadow-sm">
+        <div class="text-center font-light text-gray-600 text-sm">
+            <p class="mb-2">Metro Manila, Philippines</p>
+            <p class="mb-8">Professional Custom Pond Construction & Maintenance</p>
+            <p>&copy; 2026 RDS Koi and Bonsai Center. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+        <div class="lightbox-content">
+            <button type="button" class="lightbox-close" aria-label="Close gallery">&times;</button>
+            <button type="button" class="lightbox-prev" aria-label="Previous image">&#8249;</button>
+            <img src="" alt="" class="lightbox-image" id="lightbox-image">
+            <button type="button" class="lightbox-next" aria-label="Next image">&#8250;</button>
+            <div class="lightbox-caption">
+                <h3 id="lightbox-title"></h3>
+                <p id="lightbox-location"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/site.js"></script>
+    <script src="js/lightbox.js"></script>
+</body>
+</html>
