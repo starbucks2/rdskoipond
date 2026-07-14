@@ -59,6 +59,61 @@ body.nav-open {
     transform: translateY(-7px) rotate(-45deg);
 }
 
+/* Site navigation */
+.site-nav {
+    background: rgba(212, 228, 204, 0.95);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(42, 67, 31, 0.12);
+}
+
+.site-nav a:not(.flex) {
+    font-size: 0.875rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #1A1A1A;
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.25rem;
+    transition: color 0.2s ease, background 0.2s ease;
+}
+
+.site-nav a:not(.flex):hover {
+    color: #2A431F;
+    background: rgba(42, 67, 31, 0.08);
+}
+
+.site-nav .nav-link-active {
+    color: #fff;
+    background: #2A431F;
+    font-weight: 600;
+    box-shadow: 0 1px 3px rgba(42, 67, 31, 0.2);
+}
+
+.site-nav .nav-link-active:hover {
+    color: #fff;
+    background: #243619;
+}
+
+/* Hero with full-bleed background */
+.hero--image {
+    position: relative;
+    background-image: url('assets/main-image.webp');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero__overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        105deg,
+        rgba(249, 248, 246, 0.94) 0%,
+        rgba(249, 248, 246, 0.88) 38%,
+        rgba(249, 248, 246, 0.45) 62%,
+        rgba(249, 248, 246, 0.15) 100%
+    );
+}
+
 .mobile-nav {
     position: fixed;
     inset: 0;
@@ -68,7 +123,7 @@ body.nav-open {
     align-items: center;
     justify-content: center;
     gap: 2rem;
-    background: rgba(249, 248, 246, 0.98);
+    background: rgba(232, 239, 228, 0.98);
     opacity: 0;
     visibility: hidden;
     transition: opacity 0.25s ease, visibility 0.25s ease;
@@ -85,6 +140,13 @@ body.nav-open {
     text-transform: uppercase;
     text-decoration: none;
     color: #1A1A1A;
+}
+
+.mobile-nav a.nav-link-active {
+    color: #fff;
+    background: #2A431F;
+    padding: 0.5rem 1.25rem;
+    border-radius: 0.25rem;
 }
 
 .mobile-nav a:hover {
@@ -232,11 +294,6 @@ body.nav-open {
 .client-card:hover {
     transform: translateY(-4px);
     box-shadow: 0 12px 32px rgba(42, 67, 31, 0.08);
-}
-
-/* Active nav link */
-.nav-link-active {
-    color: #2A431F;
 }
 
 /* Page hero (inner pages) */
