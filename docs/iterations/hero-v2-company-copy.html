@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iteration 2 — Company Copy | RDS Documentation</title>
+    <link rel="stylesheet" href="../../styles.css">
+    <link rel="stylesheet" href="iteration.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'rds-bg': '#F9F8F6',
+                        'rds-green': '#2A431F',
+                        'rds-text': '#1A1A1A'
+                    },
+                    fontFamily: {
+                        'serif': ['"Playfair Display"', 'serif'],
+                        'sans': ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body class="bg-rds-bg text-rds-text font-sans antialiased">
+
+    <div class="doc-banner">
+        <strong>Iteration 2 — Company Copy</strong> After removing presentation / course language (documentation snapshot)
+        <a href="index.html">All iterations</a>
+    </div>
+
+    <header>
+        <nav class="iter-nav--v2 fixed w-full top-[42px] px-8 py-4 flex justify-between items-center z-50" aria-label="Main navigation">
+            <a href="../../index.html" class="flex items-center gap-4">
+                <img src="../../assets/rds-logo.webp" alt="RDS Logo" class="h-12 w-12 object-cover rounded-full border border-gray-300">
+                <span class="font-serif font-semibold text-lg tracking-wider">RDS KOI & BONSAI</span>
+            </a>
+            <div class="hidden md:flex gap-12 text-sm tracking-widest uppercase">
+                <a href="#">Home</a>
+                <a href="../../services.html">Services</a>
+                <a href="../../portfolio.html">Portfolio</a>
+                <a href="../../learn/index.html">Learn</a>
+                <a href="../../about.html">About</a>
+                <a href="../../contact.html">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main" class="pt-[42px]">
+        <section class="iter-hero--split min-h-screen flex items-center pt-24 px-8 md:px-24">
+            <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center w-full">
+                <div>
+                    <p class="uppercase tracking-widest text-sm text-rds-green mb-4">Est. 2018 · Metro Manila</p>
+                    <h1 class="font-serif text-5xl md:text-6xl leading-tight mb-6">
+                        Graceful Landscapes.<br>
+                        <span class="italic text-gray-600">Steadfast Quality.</span>
+                    </h1>
+                    <p class="text-lg md:text-xl font-light mb-10 max-w-lg leading-relaxed text-gray-800">
+                        Specializing in premium aquaculture, biological filtration systems, and bespoke water features for high-end properties.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="../../portfolio.html" class="bg-rds-green text-white px-8 py-4 uppercase tracking-widest text-sm text-center">View Our Work</a>
+                        <a href="../../learn/filtration.html" class="border border-rds-green text-rds-green px-8 py-4 uppercase tracking-widest text-sm text-center">Why Filtration Matters</a>
+                    </div>
+                </div>
+                <div class="h-[420px] lg:h-[520px] bg-gray-200 overflow-hidden">
+                    <img src="../../assets/main-image.webp" alt="RDS pond and landscape work" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-rds-green text-white py-16 px-8">
+            <div class="max-w-5xl mx-auto text-center">
+                <h2 class="font-serif text-3xl mb-4">Established Expertise</h2>
+                <p class="font-light tracking-wide max-w-2xl mx-auto opacity-90 mb-12">
+                    Registered since 2018, RDS combines aquaculture mastery with custom landscaping for clients across Metro Manila and beyond.
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 text-center">
+                    <div>
+                        <p class="font-serif text-4xl mb-2">90%+</p>
+                        <p class="text-sm uppercase tracking-widest opacity-80">Client Referrals</p>
+                    </div>
+                    <div>
+                        <p class="font-serif text-4xl mb-2">2018</p>
+                        <p class="text-sm uppercase tracking-widest opacity-80">Established</p>
+                    </div>
+                    <div>
+                        <p class="font-serif text-4xl mb-2">PH-Wide</p>
+                        <p class="text-sm uppercase tracking-widest opacity-80">Project Reach</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 px-8 md:px-24 max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <span class="uppercase tracking-widest text-sm text-gray-500 mb-4 block">Explore</span>
+                <h2 class="font-serif text-4xl">What We Do</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <a href="../../services.html" class="iter-card--white p-8">
+                    <h3 class="font-serif text-xl mb-3">Services</h3>
+                    <p class="font-light text-gray-600 leading-relaxed">Pond construction, filtration, maintenance, and landscaping.</p>
+                </a>
+                <a href="../../portfolio.html" class="iter-card--white p-8">
+                    <h3 class="font-serif text-xl mb-3">Portfolio</h3>
+                    <p class="font-light text-gray-600 leading-relaxed">Browse featured projects including Hundred Islands National Park.</p>
+                </a>
+                <a href="../../learn/index.html" class="iter-card--white p-8">
+                    <h3 class="font-serif text-xl mb-3">Learn</h3>
+                    <p class="font-light text-gray-600 leading-relaxed">Educational resources on filtration, koi care, and bonsai.</p>
+                </a>
+                <a href="../../contact.html" class="iter-card--white p-8">
+                    <h3 class="font-serif text-xl mb-3">Contact</h3>
+                    <p class="font-light text-gray-600 leading-relaxed">Get in touch about your next pond or landscape project.</p>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-100 py-12 px-8 text-center font-light text-gray-600 text-sm border-t border-gray-200">
+        <p>&copy; 2026 RDS Koi and Bonsai Center. Documentation snapshot — Iteration 2.</p>
+    </footer>
+</body>
+</html>

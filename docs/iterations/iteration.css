@@ -1,0 +1,121 @@
+/* Documentation iteration pages — not part of the live site */
+
+.doc-banner {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 0.65rem 1.25rem;
+    background: #1A1A1A;
+    color: #fff;
+    font-size: 0.8125rem;
+    font-weight: 400;
+    text-align: center;
+    border-bottom: 3px solid #2A431F;
+}
+
+.doc-banner strong {
+    font-weight: 600;
+}
+
+.doc-banner a {
+    color: #D4E4CC;
+    margin-left: 0.75rem;
+}
+
+/* Iteration 1 — initial single-page prototype */
+.iter-nav--initial {
+    background: rgba(249, 248, 246, 0.95);
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.iter-nav--initial a:not(.flex) {
+    color: #1A1A1A;
+}
+
+.iter-hero--split {
+    min-height: 85vh;
+}
+
+.iter-hero--split .hero__overlay {
+    display: none;
+}
+
+.iter-hero--split .hero__content {
+    max-width: none;
+}
+
+/* Iteration 2 — company copy, split hero */
+.iter-nav--v2 {
+    background: rgba(249, 248, 246, 0.95);
+    border-bottom: 1px solid #e5e7eb;
+}
+
+/* Iteration 3 — full bleed, sage nav (uses live site-nav), green expertise */
+.iter-expertise--green {
+    background: #2A431F;
+    color: #fff;
+}
+
+.iter-expertise--green .text-rds-green,
+.iter-expertise--green .font-serif.text-4xl {
+    color: #fff;
+}
+
+.iter-expertise--green .text-gray-500,
+.iter-expertise--green .text-gray-600 {
+    color: rgba(255, 255, 255, 0.82);
+}
+
+.iter-what-we-do--plain {
+    background: #F9F8F6;
+    color: inherit;
+}
+
+.iter-what-we-do--plain .what-we-do__overlay {
+    display: none;
+}
+
+.iter-card--white {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    background: #fff;
+    border: 1px solid #f3f4f6;
+    transition: border-color 0.2s ease;
+}
+
+.iter-card--white:hover {
+    border-color: #2A431F;
+}
+
+.iter-card--white h3 {
+    transition: color 0.2s ease;
+}
+
+.iter-card--white:hover h3 {
+    color: #2A431F;
+}
+
+/* Iteration 4 — green what-we-do, solid white cards */
+.iter-what-we-do--green-solid .what-we-do__overlay {
+    background: rgba(42, 67, 31, 0.93);
+}
+
+.iter-what-we-do--green-solid .what-we-do__card,
+.what-we-do__card.iter-card--solid-white {
+    background: #fff;
+    color: #1A1A1A;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: none;
+}
+
+.iter-what-we-do--green-solid .what-we-do__card p,
+.what-we-do__card.iter-card--solid-white p {
+    color: #4b5563;
+    opacity: 1;
+}
+
+.iter-what-we-do--green-solid .what-we-do__card:hover h3,
+.what-we-do__card.iter-card--solid-white:hover h3 {
+    color: #2A431F;
+}

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iteration 1 — Initial Build | RDS Documentation</title>
+    <link rel="stylesheet" href="../../styles.css">
+    <link rel="stylesheet" href="iteration.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'rds-bg': '#F9F8F6',
+                        'rds-green': '#2A431F',
+                        'rds-text': '#1A1A1A'
+                    },
+                    fontFamily: {
+                        'serif': ['"Playfair Display"', 'serif'],
+                        'sans': ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body class="bg-rds-bg text-rds-text font-sans antialiased">
+
+    <div class="doc-banner">
+        <strong>Iteration 1 — Initial Build</strong> Single-page GE008-aligned prototype (documentation snapshot)
+        <a href="index.html">All iterations</a>
+    </div>
+
+    <header>
+        <nav class="iter-nav--initial fixed w-full top-[42px] px-8 py-4 flex justify-between items-center z-50" aria-label="Main navigation">
+            <a href="#" class="flex items-center gap-4">
+                <img src="../../assets/rds-logo.webp" alt="RDS Logo" class="h-12 w-12 object-cover rounded-full border border-gray-300">
+                <span class="font-serif font-semibold text-lg tracking-wider">RDS KOI & BONSAI</span>
+            </a>
+            <div class="hidden md:flex gap-12 text-sm tracking-widest uppercase">
+                <a href="#hero">Home</a>
+                <a href="#services">Services</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#learn">Learn</a>
+                <a href="#stakeholders">Who We Serve</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main" class="pt-[42px]">
+        <section id="hero" class="iter-hero--split min-h-screen flex items-center pt-24 px-8 md:px-24">
+            <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center w-full">
+                <div>
+                    <p class="uppercase tracking-widest text-sm text-rds-green mb-4">Digital Portfolio Prototype</p>
+                    <h1 class="font-serif text-5xl md:text-6xl leading-tight mb-6">
+                        Graceful Landscapes.<br>
+                        <span class="italic text-gray-600">Steadfast Quality.</span>
+                    </h1>
+                    <p class="text-lg font-light mb-6 max-w-lg leading-relaxed text-gray-700">
+                        Showcase past projects, explain essential filtration standards, and make word-of-mouth referrals easier to share.
+                    </p>
+                    <p class="text-sm font-light text-gray-500 mb-8 max-w-lg">
+                        A centralized digital portfolio and credibility hub for RDS Koi and Bonsai Center.
+                    </p>
+                    <a href="#portfolio" class="inline-block bg-rds-green text-white px-8 py-4 uppercase tracking-widest text-sm hover:bg-opacity-90 transition-all">View Featured Ecosystems</a>
+                </div>
+                <div class="h-[420px] lg:h-[520px] bg-gray-200 overflow-hidden">
+                    <img src="../../assets/main-image.webp" alt="RDS pond and landscape work" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-rds-green text-white py-16 px-8">
+            <div class="max-w-5xl mx-auto text-center">
+                <h2 class="font-serif text-3xl mb-4">Established Expertise</h2>
+                <p class="font-light tracking-wide max-w-2xl mx-auto opacity-90 mb-12">
+                    Survey insights from our Empathize phase confirm strong demand for a professional online presence.
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 text-center">
+                    <div>
+                        <p class="font-serif text-4xl mb-2">90%+</p>
+                        <p class="text-sm uppercase tracking-widest opacity-80">Client Referrals</p>
+                    </div>
+                    <div>
+                        <p class="font-serif text-4xl mb-2">100%</p>
+                        <p class="text-sm uppercase tracking-widest opacity-80">Want Project Gallery</p>
+                    </div>
+                    <div>
+                        <p class="font-serif text-4xl mb-2">75%</p>
+                        <p class="text-sm uppercase tracking-widest opacity-80">Want Education Hub</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="py-24 px-8 md:px-24 max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <span class="uppercase tracking-widest text-sm text-gray-500 mb-4 block">What We Offer</span>
+                <h2 class="font-serif text-4xl">Core Services</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <article class="p-8 bg-white border border-gray-100">
+                    <h3 class="font-serif text-xl mb-3">Custom Pond Construction</h3>
+                    <p class="font-light text-gray-600">Bespoke koi ponds for high-end residential properties.</p>
+                </article>
+                <article class="p-8 bg-white border border-gray-100">
+                    <h3 class="font-serif text-xl mb-3">Filtration Systems</h3>
+                    <p class="font-light text-gray-600">Multi-stage biological and mechanical filtration.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="portfolio" class="pb-24 px-8 md:px-24 bg-white">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-16">
+                    <h2 class="font-serif text-4xl">Featured Ecosystems</h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <article class="pb-4">
+                        <div class="h-72 bg-gray-100 overflow-hidden mb-4">
+                            <img src="../../assets/projects/hundred-islands/hundred-islands-1.webp" alt="Hundred Islands project" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="font-serif text-xl mb-1">Hundred Islands National Park</h3>
+                        <p class="text-sm text-gray-500 uppercase tracking-widest">Alaminos City, Pangasinan</p>
+                    </article>
+                    <article class="pb-4">
+                        <div class="h-72 bg-gray-200 mb-4 flex items-center justify-center text-gray-500 text-sm">Placeholder project</div>
+                        <h3 class="font-serif text-xl mb-1">Private Estate Pond</h3>
+                        <p class="text-sm text-gray-500 uppercase tracking-widest">Metro Manila</p>
+                    </article>
+                    <article class="pb-4">
+                        <div class="h-72 bg-gray-200 mb-4 flex items-center justify-center text-gray-500 text-sm">Placeholder project</div>
+                        <h3 class="font-serif text-xl mb-1">Commercial Water Feature</h3>
+                        <p class="text-sm text-gray-500 uppercase tracking-widest">Luzon</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="learn" class="py-24 px-8 md:px-24 max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="font-serif text-4xl mb-4">Educational Hub</h2>
+                <p class="font-light text-gray-600 max-w-2xl mx-auto">Explain essential filtration standards and koi care basics.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <article class="p-8 bg-white border border-gray-100">
+                    <h3 class="font-serif text-xl mb-3">Filtration Standards</h3>
+                    <p class="font-light text-gray-600">Why biological filtration is non-negotiable for koi ponds.</p>
+                </article>
+                <article class="p-8 bg-white border border-gray-100">
+                    <h3 class="font-serif text-xl mb-3">Koi Care Basics</h3>
+                    <p class="font-light text-gray-600">Water quality, feeding, and seasonal health checks.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="stakeholders" class="py-24 px-8 md:px-24 bg-white">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center mb-16">
+                    <span class="uppercase tracking-widest text-sm text-gray-500 mb-4 block">Design Thinking Insight</span>
+                    <h2 class="font-serif text-4xl">Built for Every Stakeholder</h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <article class="p-8 border border-gray-100">
+                        <h3 class="font-serif text-xl mb-3">Property Owner</h3>
+                        <p class="font-light text-gray-600">Verify RDS credentials and browse completed work before committing.</p>
+                    </article>
+                    <article class="p-8 border border-gray-100">
+                        <h3 class="font-serif text-xl mb-3">Koi Hobbyist</h3>
+                        <p class="font-light text-gray-600">Learn filtration standards and share the portfolio with fellow enthusiasts.</p>
+                    </article>
+                    <article class="p-8 border border-gray-100">
+                        <h3 class="font-serif text-xl mb-3">Architect</h3>
+                        <p class="font-light text-gray-600">Forward a credible link to clients during the design phase.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-16 px-8 bg-gray-100 text-center">
+            <h2 class="font-serif text-2xl mb-4">Get in Touch</h2>
+            <p class="font-light text-gray-600 mb-6">This prototype is designed to be a link architects can forward to verify RDS expertise.</p>
+            <a href="#" class="inline-block bg-rds-green text-white px-8 py-4 uppercase tracking-widest text-sm">Contact RDS</a>
+        </section>
+    </main>
+
+    <footer class="bg-gray-100 py-12 px-8 text-center font-light text-gray-600 text-sm border-t border-gray-200">
+        <p>&copy; 2026 RDS Koi and Bonsai Center. Documentation snapshot — Iteration 1.</p>
+    </footer>
+</body>
+</html>

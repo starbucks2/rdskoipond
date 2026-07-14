@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design Iterations | RDS Documentation</title>
+    <link rel="stylesheet" href="../../styles.css">
+    <link rel="stylesheet" href="iteration.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'rds-bg': '#F9F8F6',
+                        'rds-green': '#2A431F',
+                        'rds-text': '#1A1A1A'
+                    },
+                    fontFamily: {
+                        'serif': ['"Playfair Display"', 'serif'],
+                        'sans': ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body class="bg-rds-bg text-rds-text font-sans antialiased">
+
+    <div class="doc-banner">
+        <strong>Documentation Hub</strong> — Saved homepage iterations for report &amp; presentation screenshots
+    </div>
+
+    <main class="max-w-3xl mx-auto py-16 px-8">
+        <h1 class="font-serif text-4xl mb-4">Homepage Iterations</h1>
+        <p class="font-light text-gray-600 mb-10 leading-relaxed">
+            Open any snapshot below to screenshot it for your documentation. The live site is
+            <a href="../../index.html" class="text-rds-green underline underline-offset-4">index.html</a>.
+            Reference images from chat are in <a href="../references/README.md" class="text-rds-green underline underline-offset-4">docs/references/</a>.
+        </p>
+
+        <ol class="space-y-6 list-decimal list-inside">
+            <li class="p-6 bg-white border border-gray-100">
+                <a href="initial-build.html" class="font-serif text-xl text-rds-green underline underline-offset-4">initial-build.html</a>
+                <p class="font-light text-gray-600 mt-2 ml-6">Single-page GE008-aligned prototype — course language, survey stats, “Featured Ecosystems,” stakeholder section.</p>
+            </li>
+            <li class="p-6 bg-white border border-gray-100">
+                <a href="hero-v2-company-copy.html" class="font-serif text-xl text-rds-green underline underline-offset-4">hero-v2-company-copy.html</a>
+                <p class="font-light text-gray-600 mt-2 ml-6">After removing presentation jargon — split hero with image column, real company copy.</p>
+            </li>
+            <li class="p-6 bg-white border border-gray-100">
+                <a href="hero-v3-fullbleed-classic-sections.html" class="font-serif text-xl text-rds-green underline underline-offset-4">hero-v3-fullbleed-classic-sections.html</a>
+                <p class="font-light text-gray-600 mt-2 ml-6">Owner feedback — full-bleed hero, sage nav, active page pill, green “Established Expertise.”</p>
+            </li>
+            <li class="p-6 bg-white border border-gray-100">
+                <a href="hero-v4-green-what-we-do.html" class="font-serif text-xl text-rds-green underline underline-offset-4">hero-v4-green-what-we-do.html</a>
+                <p class="font-light text-gray-600 mt-2 ml-6">Peer feedback — green moved to “What We Do” with photo overlay, solid white cards.</p>
+            </li>
+            <li class="p-6 bg-white border border-gray-100">
+                <a href="../../index.html" class="font-serif text-xl text-rds-green underline underline-offset-4">index.html (final)</a>
+                <p class="font-light text-gray-600 mt-2 ml-6">Current live homepage — frosted glass cards and softened section transitions.</p>
+            </li>
+        </ol>
+    </main>
+</body>
+</html>
