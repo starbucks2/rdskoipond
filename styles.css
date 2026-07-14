@@ -251,3 +251,133 @@ button:focus-visible {
     outline: 2px solid #2A431F;
     outline-offset: 4px;
 }
+
+/* Learn sub-navigation */
+.learn-subnav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 2rem;
+    margin-bottom: 3rem;
+}
+
+.learn-subnav__link {
+    font-size: 0.75rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #6b7280;
+    padding-bottom: 0.25rem;
+    border-bottom: 1px solid transparent;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.learn-subnav__link:hover,
+.learn-subnav__link.is-active {
+    color: #2A431F;
+    border-bottom-color: #2A431F;
+}
+
+.learn-topic-card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Koi variety split layout */
+.learn-split__media {
+    position: relative;
+    background: #eceae6;
+    overflow: hidden;
+}
+
+.learn-split__img.is-missing {
+    display: none;
+}
+
+.learn-split__placeholder {
+    position: absolute;
+    inset: 0;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 1.5rem;
+    text-align: center;
+    color: #6b7280;
+    font-size: 0.875rem;
+    font-weight: 300;
+}
+
+.learn-split__media.is-placeholder .learn-split__placeholder {
+    display: flex;
+}
+
+.learn-split__placeholder code {
+    font-size: 0.75rem;
+    color: #2A431F;
+    background: rgba(255, 255, 255, 0.7);
+    padding: 0.125rem 0.375rem;
+    border-radius: 0.125rem;
+}
+
+.learn-split__credit {
+    margin-top: 0.75rem;
+    font-size: 0.75rem;
+    color: #9ca3af;
+    font-weight: 300;
+}
+
+.learn-split__credit a {
+    color: #2A431F;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.learn-split__credit .source-pending {
+    color: #9ca3af;
+    font-style: italic;
+    text-decoration: none;
+}
+
+.koi-sources cite {
+    font-style: italic;
+}
+
+/* Portfolio card placeholders */
+.portfolio-card__media {
+    position: relative;
+}
+
+.portfolio-card__img.is-missing {
+    display: none;
+}
+
+.portfolio-card__placeholder {
+    position: absolute;
+    inset: 0;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 1.5rem;
+    text-align: center;
+    color: #6b7280;
+    font-size: 0.875rem;
+    font-weight: 300;
+    background: #eceae6;
+}
+
+.portfolio-card__media.is-placeholder .portfolio-card__placeholder {
+    display: flex;
+}
+
+.portfolio-card__placeholder code {
+    font-size: 0.7rem;
+    color: #2A431F;
+    background: rgba(255, 255, 255, 0.7);
+    padding: 0.125rem 0.375rem;
+    border-radius: 0.125rem;
+}

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn why biological filtration is essential for koi ponds, plus care basics from RDS Koi and Bonsai Center.">
+    <title>Filtration & Pond Care | RDS Koi and Bonsai Center</title>
+    <link rel="stylesheet" href="../styles.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'rds-bg': '#F9F8F6',
+                        'rds-green': '#2A431F',
+                        'rds-text': '#1A1A1A'
+                    },
+                    fontFamily: {
+                        'serif': ['"Playfair Display"', 'serif'],
+                        'sans': ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body class="bg-rds-bg text-rds-text font-sans antialiased">
+
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <header>
+        <nav class="fixed w-full top-0 px-8 py-4 flex justify-between items-center z-50 bg-[#F9F8F6]/90 backdrop-blur-sm border-b border-gray-200" aria-label="Main navigation">
+            <a href="../index.html" class="flex items-center gap-4">
+                <img src="../assets/rds-logo.webp" alt="RDS Logo" class="h-12 w-12 object-cover rounded-full border border-gray-300">
+                <span class="font-serif font-semibold text-lg tracking-wider">RDS KOI & BONSAI</span>
+            </a>
+            <div class="hidden md:flex gap-12 text-sm tracking-widest uppercase">
+                <a href="../index.html" class="hover:text-rds-green transition-colors">Home</a>
+                <a href="../services.html" class="hover:text-rds-green transition-colors">Services</a>
+                <a href="../portfolio.html" class="hover:text-rds-green transition-colors">Portfolio</a>
+                <a href="index.html" class="nav-link-active hover:text-rds-green transition-colors">Learn</a>
+                <a href="../about.html" class="hover:text-rds-green transition-colors">About</a>
+                <a href="../contact.html" class="hover:text-rds-green transition-colors">Contact</a>
+            </div>
+            <button type="button" class="nav-toggle md:hidden" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+            </button>
+        </nav>
+        <div id="mobile-nav" class="mobile-nav md:hidden" aria-hidden="true">
+            <a href="../index.html">Home</a>
+            <a href="../services.html">Services</a>
+            <a href="../portfolio.html">Portfolio</a>
+            <a href="index.html">Learn</a>
+            <a href="../about.html">About</a>
+            <a href="../contact.html">Contact</a>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="page-hero px-8 md:px-24 max-w-7xl mx-auto text-center">
+            <span class="uppercase tracking-widest text-sm text-gray-500 mb-4 block">Educational Hub</span>
+            <h1 class="font-serif text-4xl md:text-5xl mb-6">The Science of Clear Water</h1>
+            <p class="font-light text-gray-600 max-w-2xl mx-auto leading-relaxed">
+                Practical guides on pond filtration and ongoing care—from the team that builds and maintains these systems every day.
+            </p>
+        </section>
+
+        <nav class="learn-subnav px-8 md:px-24 max-w-7xl mx-auto" aria-label="Learn topics">
+            <a href="index.html" class="learn-subnav__link">Overview</a>
+            <a href="filtration.html" class="learn-subnav__link is-active">Filtration</a>
+            <a href="koi.html" class="learn-subnav__link">Koi Varieties</a>
+        </nav>
+
+        <section class="pb-24 px-8 md:px-24 bg-white">
+            <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16">
+                <div class="w-full md:w-1/2 h-[500px] bg-gray-200">
+                    <img src="https://images.unsplash.com/photo-1615895786522-870d057a660a?q=80&w=1000&auto=format&fit=crop" alt="Filtration system components" class="w-full h-full object-cover" loading="lazy">
+                </div>
+                <div class="w-full md:w-1/2">
+                    <h2 class="font-serif text-4xl mb-6">Why Biological Filtration is Non-Negotiable</h2>
+                    <p class="font-light leading-relaxed mb-6 text-gray-700">
+                        Custom pond construction demands a significant financial investment, making a robust filtration network the absolute lifeblood of your feature. Many architectural designs prioritize aesthetics over function, resulting in shallow environments or inadequate filtration spaces.
+                    </p>
+                    <p class="font-light leading-relaxed text-gray-700">
+                        At RDS, we strictly implement advanced, multi-stage biological and mechanical filtration chambers. By optimizing surface area and water turnover, our systems naturally neutralize toxic ammonia and sustain flawless clarity—ensuring your premium koi thrive for generations.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 px-8 md:px-24 max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <article class="p-10 bg-white border border-gray-100">
+                    <h2 class="font-serif text-2xl mb-4">Koi Care Basics</h2>
+                    <p class="font-light text-gray-600 leading-relaxed mb-4">
+                        Water quality, feeding routines, and seasonal health checks are essential for long-lived fish. RDS educates clients so they understand the ongoing care their investment requires.
+                    </p>
+                    <ul class="font-light text-gray-600 text-sm space-y-2 list-disc list-inside mb-6">
+                        <li>Monitor ammonia, nitrite, and pH levels regularly</li>
+                        <li>Feed based on water temperature and fish activity</li>
+                        <li>Schedule seasonal health checks and pond cleaning</li>
+                    </ul>
+                    <a href="koi.html" class="text-rds-green text-sm underline underline-offset-4">Explore koi varieties</a>
+                </article>
+                <article class="p-10 bg-white border border-gray-100">
+                    <h2 class="font-serif text-2xl mb-4">Bonsai & Landscape Integration</h2>
+                    <p class="font-light text-gray-600 leading-relaxed mb-4">
+                        Thoughtful planting and hardscape choices elevate the overall water feature experience. RDS combines aquaculture expertise with landscape design for cohesive outdoor spaces.
+                    </p>
+                    <ul class="font-light text-gray-600 text-sm space-y-2 list-disc list-inside">
+                        <li>Balance shade, planting, and open water views</li>
+                        <li>Select species suited to the local climate</li>
+                        <li>Integrate bonsai as focal points near water features</li>
+                    </ul>
+                </article>
+            </div>
+
+            <div class="mt-16 text-center">
+                <a href="../services.html" class="border border-rds-green text-rds-green px-8 py-4 uppercase tracking-widest text-sm hover:bg-rds-green hover:text-white transition-all">View Our Services</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-100 pt-16 pb-12 px-8 flex flex-col items-center border-t border-gray-200">
+        <img src="../assets/rds-banner.webp" alt="RDS Koi and Bonsai Center banner" class="max-w-2xl w-full h-auto object-contain mb-12 shadow-sm">
+        <div class="text-center font-light text-gray-600 text-sm">
+            <p class="mb-2">Metro Manila, Philippines</p>
+            <p class="mb-8">Professional Custom Pond Construction & Maintenance</p>
+            <p>&copy; 2026 RDS Koi and Bonsai Center. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../js/site.js"></script>
+</body>
+</html>

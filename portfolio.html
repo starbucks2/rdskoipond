@@ -40,7 +40,7 @@
                 <a href="index.html" class="hover:text-rds-green transition-colors">Home</a>
                 <a href="services.html" class="hover:text-rds-green transition-colors">Services</a>
                 <a href="portfolio.html" class="nav-link-active hover:text-rds-green transition-colors">Portfolio</a>
-                <a href="learn.html" class="hover:text-rds-green transition-colors">Learn</a>
+                <a href="learn/index.html" class="hover:text-rds-green transition-colors">Learn</a>
                 <a href="about.html" class="hover:text-rds-green transition-colors">About</a>
                 <a href="contact.html" class="hover:text-rds-green transition-colors">Contact</a>
             </div>
@@ -54,7 +54,7 @@
             <a href="index.html">Home</a>
             <a href="services.html">Services</a>
             <a href="portfolio.html">Portfolio</a>
-            <a href="learn.html">Learn</a>
+            <a href="learn/index.html">Learn</a>
             <a href="about.html">About</a>
             <a href="contact.html">Contact</a>
         </div>
@@ -70,38 +70,65 @@
         </section>
 
         <section class="pb-24 px-8 md:px-24">
-            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12">
+            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-16">
                 <article class="gallery-item pb-4" tabindex="0" role="button" aria-label="View Hundred Islands National Park project"
                     data-project-title="Hundred Islands National Park"
                     data-project-location="Alaminos City, Pangasinan"
                     data-project-images='["assets/projects/hundred-islands/hundred-islands-1.webp","assets/projects/hundred-islands/hundred-islands-2.webp","assets/projects/hundred-islands/hundred-islands-3.webp","assets/projects/hundred-islands/hundred-islands-4.webp","assets/projects/hundred-islands/hundred-islands-5.webp","assets/projects/hundred-islands/hundred-islands-6.webp","assets/projects/hundred-islands/hundred-islands-7.webp","assets/projects/hundred-islands/hundred-islands-8.webp"]'>
-                    <div class="h-96 overflow-hidden mb-6 bg-gray-100">
+                    <div class="portfolio-card__media h-[28rem] overflow-hidden mb-6 bg-gray-100">
                         <img src="assets/projects/hundred-islands/hundred-islands-1.webp" class="w-full h-full object-cover gallery-img" alt="Hundred Islands National Park water feature" loading="lazy">
                     </div>
-                    <h2 class="font-serif text-xl mb-2">Hundred Islands National Park</h2>
+                    <p class="text-xs uppercase tracking-widest text-rds-green mb-2">Public & Recreation</p>
+                    <h2 class="font-serif text-2xl mb-2">Hundred Islands National Park</h2>
                     <p class="text-sm text-gray-500 uppercase tracking-widest">Alaminos City, Pangasinan</p>
                 </article>
 
-                <article class="gallery-item pb-4 md:mt-12" tabindex="0" role="button" aria-label="View Premium Ecosystem Build project"
-                    data-project-title="Premium Ecosystem Build"
-                    data-project-location="Alabang"
-                    data-project-images='["https://images.unsplash.com/photo-1525498128493-380d1990a112?q=80&w=1200&auto=format&fit=crop"]'>
-                    <div class="h-96 overflow-hidden mb-6 bg-gray-100">
-                        <img src="https://images.unsplash.com/photo-1525498128493-380d1990a112?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover gallery-img" alt="Premium ecosystem pond build" loading="lazy">
+                <article class="gallery-item pb-4" tabindex="0" role="button" aria-label="View Batangas Lakelands project"
+                    data-project-title="Batangas Lakelands"
+                    data-project-location="Balete, Batangas"
+                    data-project-images='["assets/projects/batangas-lakelands/batangas-lakelands-1.webp"]'>
+                    <div class="portfolio-card__media is-placeholder h-[28rem] overflow-hidden mb-6 bg-gray-100">
+                        <img src="assets/projects/batangas-lakelands/batangas-lakelands-1.webp" class="w-full h-full object-cover gallery-img portfolio-card__img" alt="Batangas Lakelands landscape work" loading="lazy">
+                        <div class="portfolio-card__placeholder">
+                            <span>Photos coming soon</span>
+                            <code>assets/projects/batangas-lakelands/</code>
+                        </div>
                     </div>
-                    <h2 class="font-serif text-xl mb-2">Premium Ecosystem Build</h2>
-                    <p class="text-sm text-gray-500 uppercase tracking-widest">Alabang</p>
+                    <p class="text-xs uppercase tracking-widest text-rds-green mb-2">Commercial & Recreation</p>
+                    <h2 class="font-serif text-2xl mb-2">Batangas Lakelands</h2>
+                    <p class="text-sm text-gray-500 uppercase tracking-widest">Balete, Batangas</p>
                 </article>
 
-                <article class="gallery-item pb-4" tabindex="0" role="button" aria-label="View High-Capacity Filtration project"
-                    data-project-title="High-Capacity Filtration"
-                    data-project-location="Forbes Park"
-                    data-project-images='["https://images.unsplash.com/photo-1583345437812-70b9eb2ce61e?q=80&w=1200&auto=format&fit=crop"]'>
-                    <div class="h-96 overflow-hidden mb-6 bg-gray-100">
-                        <img src="https://images.unsplash.com/photo-1583345437812-70b9eb2ce61e?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover gallery-img" alt="High-capacity filtration installation" loading="lazy">
+                <article class="gallery-item pb-4" tabindex="0" role="button" aria-label="View Luxury Private Residences project"
+                    data-project-title="Luxury Private Residences"
+                    data-project-location="Residential Estates"
+                    data-project-images='["assets/projects/luxury-residences/luxury-residences-1.webp"]'>
+                    <div class="portfolio-card__media is-placeholder h-[28rem] overflow-hidden mb-6 bg-gray-100">
+                        <img src="assets/projects/luxury-residences/luxury-residences-1.webp" class="w-full h-full object-cover gallery-img portfolio-card__img" alt="Luxury private residence landscape and water feature" loading="lazy">
+                        <div class="portfolio-card__placeholder">
+                            <span>Photos coming soon</span>
+                            <code>assets/projects/luxury-residences/</code>
+                        </div>
                     </div>
-                    <h2 class="font-serif text-xl mb-2">High-Capacity Filtration</h2>
-                    <p class="text-sm text-gray-500 uppercase tracking-widest">Forbes Park</p>
+                    <p class="text-xs uppercase tracking-widest text-rds-green mb-2">Residential</p>
+                    <h2 class="font-serif text-2xl mb-2">Luxury Private Residences</h2>
+                    <p class="text-sm text-gray-500 uppercase tracking-widest">High-End Private Properties</p>
+                </article>
+
+                <article class="gallery-item pb-4" tabindex="0" role="button" aria-label="View Commercial and Mixed-Use Developments project"
+                    data-project-title="Commercial & Mixed-Use Developments"
+                    data-project-location="Malls & Condominiums"
+                    data-project-images='["assets/projects/commercial-developments/commercial-developments-1.webp"]'>
+                    <div class="portfolio-card__media is-placeholder h-[28rem] overflow-hidden mb-6 bg-gray-100">
+                        <img src="assets/projects/commercial-developments/commercial-developments-1.webp" class="w-full h-full object-cover gallery-img portfolio-card__img" alt="Commercial and mixed-use property landscape installation" loading="lazy">
+                        <div class="portfolio-card__placeholder">
+                            <span>Photos coming soon</span>
+                            <code>assets/projects/commercial-developments/</code>
+                        </div>
+                    </div>
+                    <p class="text-xs uppercase tracking-widest text-rds-green mb-2">Commercial</p>
+                    <h2 class="font-serif text-2xl mb-2">Commercial & Mixed-Use Developments</h2>
+                    <p class="text-sm text-gray-500 uppercase tracking-widest">Malls & Condominiums</p>
                 </article>
             </div>
         </section>
@@ -130,6 +157,7 @@
     </div>
 
     <script src="js/site.js"></script>
+    <script src="js/portfolio-images.js"></script>
     <script src="js/lightbox.js"></script>
 </body>
 </html>
