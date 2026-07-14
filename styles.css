@@ -83,14 +83,14 @@ body.nav-open {
 }
 
 .site-nav .nav-link-active {
-    color: #fff;
+    color: #fff !important;
     background: #2A431F;
     font-weight: 600;
     box-shadow: 0 1px 3px rgba(42, 67, 31, 0.2);
 }
 
 .site-nav .nav-link-active:hover {
-    color: #fff;
+    color: #fff !important;
     background: #243619;
 }
 
@@ -105,13 +105,64 @@ body.nav-open {
 .hero__overlay {
     position: absolute;
     inset: 0;
+    background:
+        linear-gradient(
+            to bottom,
+            transparent 55%,
+            rgba(249, 248, 246, 0.45) 82%,
+            rgba(249, 248, 246, 1) 100%
+        ),
+        linear-gradient(
+            105deg,
+            rgba(249, 248, 246, 0.94) 0%,
+            rgba(249, 248, 246, 0.88) 38%,
+            rgba(249, 248, 246, 0.45) 62%,
+            rgba(249, 248, 246, 0.15) 100%
+        ),
+        rgba(0, 0, 0, 0.12);
+}
+
+/* Established Expertise — blends from hero */
+.expertise-section {
+    background: #F9F8F6;
+}
+
+/* What We Do — green section with subtle photo overlay */
+.what-we-do {
+    position: relative;
+    background-image: url('assets/main-image.webp');
+    background-size: cover;
+    background-position: center;
+}
+
+.what-we-do__overlay {
+    position: absolute;
+    inset: 0;
     background: linear-gradient(
-        105deg,
-        rgba(249, 248, 246, 0.94) 0%,
-        rgba(249, 248, 246, 0.88) 38%,
-        rgba(249, 248, 246, 0.45) 62%,
-        rgba(249, 248, 246, 0.15) 100%
+        to bottom,
+        rgba(249, 248, 246, 1) 0%,
+        rgba(232, 239, 228, 0.75) 5%,
+        rgba(42, 67, 31, 0.88) 16%,
+        rgba(42, 67, 31, 0.93) 85%,
+        rgba(42, 67, 31, 0.96) 100%
     );
+}
+
+.what-we-do__card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    transition: background 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
+
+.what-we-do__card:hover {
+    background: rgba(255, 255, 255, 0.16);
+    border-color: rgba(255, 255, 255, 0.45);
+    transform: translateY(-2px);
 }
 
 .mobile-nav {
@@ -143,7 +194,7 @@ body.nav-open {
 }
 
 .mobile-nav a.nav-link-active {
-    color: #fff;
+    color: #fff !important;
     background: #2A431F;
     padding: 0.5rem 1.25rem;
     border-radius: 0.25rem;
