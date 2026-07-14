@@ -1,0 +1,14 @@
+RDS Koi and Bonsai Center - Prototype Package
+Group 1
+
+Live Site: https://whyburrito.github.io/RDS-Website-Prototype/index.html
+
+How to view the prototype locally:
+
+    Download this folder from Google Drive (Google will automatically download it as a .zip file).
+
+    Extract/Unzip the downloaded file to your local computer.
+
+    Open the extracted folder and double-click the index.html file.
+
+    The prototype will open and run fully functionally in any modern web browser.
