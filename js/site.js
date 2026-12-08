@@ -310,9 +310,9 @@ document.addEventListener('DOMContentLoaded', () => {
             ].join('\n');
 
             lastFormattedInquiry = bodyText;
-            const mailtoHref = `mailto:rdskoiandbonsaicenter@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(bodyText)}`;
+            const gmailHref = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent('rdskoiandbonsaicenter@gmail.com')}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(bodyText)}`;
 
-            if (mailtoTrigger) mailtoTrigger.href = mailtoHref;
+            if (mailtoTrigger) mailtoTrigger.href = gmailHref;
 
             if (statusBox) {
                 statusBox.classList.remove('hidden');
