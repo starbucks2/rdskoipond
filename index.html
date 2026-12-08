@@ -101,7 +101,7 @@
     <main id="main">
 
         <!-- 1. HERO SECTION — PLACE CAROUSEL + LIVE 3D KOI POND -->
-        <section id="hero" class="hero-stage min-h-screen flex items-center pt-28 pb-28 px-6 md:px-16 lg:px-24">
+        <section id="hero" class="hero-stage min-h-screen flex flex-col justify-between pt-28 pb-8 px-6 md:px-16 lg:px-24 gap-10">
             <!-- Carousel Backdrop Layer -->
             <div id="hero-carousel" class="hero-carousel-layer">
                 <!-- Slide 0: Real Place Background (Batangas Lakelands) -->
@@ -137,7 +137,7 @@
 
             <div class="hero-vignette" aria-hidden="true"></div>
 
-            <div class="relative z-10 max-w-3xl pointer-events-none">
+            <div class="relative z-10 max-w-3xl my-auto pointer-events-none">
                 <div class="hero-animate inline-flex items-center gap-3 px-4 py-1.5 rounded-full glass-dark text-rds-gold text-xs tracking-[0.22em] uppercase mb-7 pointer-events-auto">
                     <span class="w-1.5 h-1.5 rounded-full bg-rds-gold"></span>
                     Est. 2018 · Metro Manila, Philippines
@@ -169,26 +169,26 @@
                 <span>Click water to ripple · Move cursor to pan</span>
             </div>
 
-            <!-- Hero Carousel Switcher Bar (Place Backgrounds <-> Live 3D Koi Pond) -->
-            <div class="absolute bottom-6 left-6 right-6 md:left-16 md:right-16 lg:left-24 lg:right-24 z-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-                <div class="flex items-center gap-2 flex-wrap p-1.5 rounded-full glass-dark max-w-full overflow-x-auto" role="group" aria-label="Hero backdrop carousel">
-                    <button type="button" class="hero-slide-pill is-active" data-hero-slide="0" aria-pressed="true">
-                        <i data-lucide="image" class="w-3.5 h-3.5"></i>
+            <!-- Hero Carousel Switcher Bar (Normal flow on mobile so it never overlaps CTAs) -->
+            <div class="relative z-10 w-full flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
+                <div class="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-1.5 p-1.5 rounded-2xl sm:rounded-full glass-dark" role="group" aria-label="Hero backdrop carousel">
+                    <button type="button" class="hero-slide-pill is-active justify-center" data-hero-slide="0" aria-pressed="true">
+                        <i data-lucide="image" class="w-3.5 h-3.5 shrink-0"></i>
                         <span>Place View</span>
                     </button>
-                    <button type="button" class="hero-slide-pill" data-hero-slide="1" aria-pressed="false">
-                        <i data-lucide="fish" class="w-3.5 h-3.5"></i>
-                        <span>Live 3D Koi Pond</span>
+                    <button type="button" class="hero-slide-pill justify-center" data-hero-slide="1" aria-pressed="false">
+                        <i data-lucide="fish" class="w-3.5 h-3.5 shrink-0"></i>
+                        <span>Live 3D Koi</span>
                     </button>
-                    <button type="button" class="hero-slide-pill" data-hero-slide="2" aria-pressed="false">
+                    <button type="button" class="hero-slide-pill justify-center" data-hero-slide="2" aria-pressed="false">
                         <span>Private Estate</span>
                     </button>
-                    <button type="button" class="hero-slide-pill" data-hero-slide="3" aria-pressed="false">
+                    <button type="button" class="hero-slide-pill justify-center" data-hero-slide="3" aria-pressed="false">
                         <span>Hundred Islands</span>
                     </button>
                 </div>
 
-                <div class="flex items-center gap-3 self-end sm:self-auto">
+                <div class="flex items-center justify-end gap-2.5">
                     <span id="hero-slide-caption" class="hidden xl:inline-block px-3.5 py-1.5 rounded-full glass-dark text-[11px] tracking-[0.14em] uppercase text-rds-ivory/80">
                         Batangas Lakelands · Balete, Batangas
                     </span>
@@ -258,28 +258,33 @@
                     <div class="hero-fallback-bg" aria-hidden="true"></div>
                     <div id="showcase-pond-canvas" class="pond-canvas-wrap"></div>
 
-                    <!-- Top-left Controls: Day/Night Toggle -->
-                    <div class="absolute top-4 left-4 z-10 flex items-center gap-1 p-1 rounded-full glass-dark">
-                        <button type="button" id="pond-day-btn" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs uppercase tracking-wider font-medium bg-[#C5A15B] text-[#102A22] transition-colors">
-                            <i data-lucide="sun" class="w-3.5 h-3.5"></i>
-                            <span>Daylight</span>
-                        </button>
-                        <button type="button" id="pond-night-btn" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs uppercase tracking-wider font-medium text-[#F5F1E8] hover:text-rds-gold transition-colors">
-                            <i data-lucide="moon" class="w-3.5 h-3.5"></i>
-                            <span>Lantern Night</span>
-                        </button>
-                    </div>
+                    <!-- Unified Responsive Top Controls Bar (prevents overlap on narrow mobile) -->
+                    <div class="absolute top-3 left-3 right-3 z-10 flex flex-wrap items-center justify-between gap-2 pointer-events-none">
+                        <div class="flex items-center gap-1 p-1 rounded-full glass-dark pointer-events-auto">
+                            <button type="button" id="pond-day-btn" class="inline-flex items-center gap-1 px-2.5 sm:px-3.5 py-1.5 rounded-full text-[11px] sm:text-xs uppercase tracking-wider font-medium bg-[#C5A15B] text-[#102A22] transition-colors">
+                                <i data-lucide="sun" class="w-3.5 h-3.5"></i>
+                                <span>Daylight</span>
+                            </button>
+                            <button type="button" id="pond-night-btn" class="inline-flex items-center gap-1 px-2.5 sm:px-3.5 py-1.5 rounded-full text-[11px] sm:text-xs uppercase tracking-wider font-medium text-[#F5F1E8] hover:text-rds-gold transition-colors">
+                                <i data-lucide="moon" class="w-3.5 h-3.5"></i>
+                                <span>Night</span>
+                            </button>
+                        </div>
 
-                    <!-- Top-right Action Buttons -->
-                    <div class="absolute top-4 right-4 z-10 flex items-center gap-2">
-                        <button type="button" id="pond-ripple-btn" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full glass-dark text-xs uppercase tracking-wider text-rds-ivory hover:text-rds-gold transition-colors">
-                            <i data-lucide="waves" class="w-3.5 h-3.5 text-rds-gold"></i>
-                            <span>Ripple Water</span>
-                        </button>
-                        <button type="button" id="pond-reset-btn" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full glass-dark text-xs uppercase tracking-wider text-rds-ivory hover:text-rds-gold transition-colors" aria-label="Reset 3D camera">
-                            <i data-lucide="rotate-ccw" class="w-3.5 h-3.5 text-rds-gold"></i>
-                            <span class="hidden sm:inline">Reset View</span>
-                        </button>
+                        <div class="flex items-center gap-1.5 pointer-events-auto">
+                            <button type="button" id="pond-feed-btn" class="inline-flex items-center gap-1.5 px-3 py-1.5 sm:py-2 rounded-full bg-rds-gold text-rds-forest font-semibold text-[11px] sm:text-xs uppercase tracking-wider hover:bg-[#d4b26f] transition-colors">
+                                <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+                                <span>Feed Koi</span>
+                            </button>
+                            <button type="button" id="pond-ripple-btn" class="inline-flex items-center gap-1.5 px-3 py-1.5 sm:py-2 rounded-full glass-dark text-[11px] sm:text-xs uppercase tracking-wider text-rds-ivory hover:text-rds-gold transition-colors">
+                                <i data-lucide="waves" class="w-3.5 h-3.5 text-rds-gold"></i>
+                                <span>Ripple</span>
+                            </button>
+                            <button type="button" id="pond-reset-btn" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3.5 py-1.5 sm:py-2 rounded-full glass-dark text-[11px] sm:text-xs uppercase tracking-wider text-rds-ivory hover:text-rds-gold transition-colors" aria-label="Reset 3D camera">
+                                <i data-lucide="rotate-ccw" class="w-3.5 h-3.5 text-rds-gold"></i>
+                                <span class="hidden sm:inline">Reset View</span>
+                            </button>
+                        </div>
                     </div>
 
                     <!-- Bottom Variety Bar -->

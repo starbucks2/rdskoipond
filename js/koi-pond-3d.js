@@ -523,6 +523,7 @@ export class KoiPond3D {
         this.koiAgents = [];
         this.lilyPads = [];
         this.reeds = [];
+        this.foodPellets = [];
 
         if (!isWebGLAvailable()) {
             this.markFallback();
@@ -788,6 +789,15 @@ export class KoiPond3D {
         this.scene.add(this.waterMesh);
         this.disposables.push(waterGeo, this.waterMat);
 
+        // Shared geometry/material for interactive koi food pellets
+        this.pelletGeo = new THREE.SphereGeometry(0.032, 8, 8);
+        this.pelletMat = new THREE.MeshStandardMaterial({
+            color: '#c98a3b',
+            roughness: 0.6,
+            metalness: 0.05
+        });
+        this.disposables.push(this.pelletGeo, this.pelletMat);
+
         this.applyTimeOfDay(this.timeOfDay);
     }
 
@@ -890,6 +900,33 @@ export class KoiPond3D {
 
     triggerCenterRipple() {
         this.triggerRipple((Math.random() - 0.5) * 1.2, (Math.random() - 0.5) * 1.2, 1.25);
+    }
+
+    dropFoodPellets(cx = 0, cz = 0, count = 8) {
+        if (!this.scene || !this.pelletGeo || !this.pelletMat) return;
+        // Cap max active pellets so repeated clicks stay fast
+        while (this.foodPellets.length > 24) {
+            const oldest = this.foodPellets.shift();
+            this.scene.remove(oldest.mesh);
+        }
+
+        for (let i = 0; i < count; i++) {
+            const angle = Math.random() * Math.PI * 2;
+            const spread = 0.15 + Math.random() * 0.95;
+            const px = THREE.MathUtils.clamp(cx + Math.cos(angle) * spread, -2.5, 2.5);
+            const pz = THREE.MathUtils.clamp(cz + Math.sin(angle) * spread, -2.5, 2.5);
+            const mesh = new THREE.Mesh(this.pelletGeo, this.pelletMat);
+            mesh.position.set(px, 0.01, pz);
+            this.scene.add(mesh);
+            this.foodPellets.push({
+                mesh,
+                x: px,
+                z: pz,
+                phase: Math.random() * Math.PI * 2,
+                age: 0
+            });
+        }
+        this.triggerRipple(cx, cz, 1.3);
     }
 
     setTimeOfDay(mode) {
@@ -1030,8 +1067,42 @@ export class KoiPond3D {
             }
         }
 
-        // Gentle attraction to recent ripple
-        if (this.targetAttractor && this.attractorTimer > 0) {
+        // 1. Seek nearest floating food pellet if available
+        let nearestPellet = null;
+        let nearestDist = Infinity;
+        for (const p of this.foodPellets) {
+            const d = Math.hypot(p.x - pos.x, p.z - pos.z);
+            if (d < nearestDist) {
+                nearestDist = d;
+                nearestPellet = p;
+            }
+        }
+
+        let activeSpeed = agent.speed;
+        let targetDepth = agent.baseDepth;
+
+        if (nearestPellet) {
+            const dx = nearestPellet.x - pos.x;
+            const dz = nearestPellet.z - pos.z;
+            const toFood = Math.atan2(dx, dz);
+            let diff = toFood - agent.heading;
+            while (diff > Math.PI) diff -= Math.PI * 2;
+            while (diff < -Math.PI) diff += Math.PI * 2;
+            targetTurn += diff * 2.2;
+            activeSpeed = agent.speed * 1.45;
+            targetDepth = -0.14;
+
+            // Eat pellet when koi mouth reaches it
+            const mouthX = pos.x + Math.sin(agent.heading) * 0.42;
+            const mouthZ = pos.z + Math.cos(agent.heading) * 0.42;
+            if (Math.hypot(nearestPellet.x - mouthX, nearestPellet.z - mouthZ) < 0.34) {
+                this.scene.remove(nearestPellet.mesh);
+                const idx = this.foodPellets.indexOf(nearestPellet);
+                if (idx !== -1) this.foodPellets.splice(idx, 1);
+                this.triggerRipple(nearestPellet.x, nearestPellet.z, 0.95);
+            }
+        } else if (this.targetAttractor && this.attractorTimer > 0) {
+            // Gentle attraction to recent ripple
             const dx = this.targetAttractor.x - pos.x;
             const dz = this.targetAttractor.y - pos.z;
             const d = Math.hypot(dx, dz);
@@ -1049,9 +1120,10 @@ export class KoiPond3D {
         const turnRate = (agent.heading - prevHeading) / Math.max(dt, 0.001);
 
         // Move forward along +Z heading
-        pos.x += Math.sin(agent.heading) * agent.speed * dt;
-        pos.z += Math.cos(agent.heading) * agent.speed * dt;
-        pos.y = agent.baseDepth + Math.sin(this.elapsed * 0.85 + agent.phase) * 0.045;
+        pos.x += Math.sin(agent.heading) * activeSpeed * dt;
+        pos.z += Math.cos(agent.heading) * activeSpeed * dt;
+        const desiredY = targetDepth + Math.sin(this.elapsed * 0.85 + agent.phase) * 0.04;
+        pos.y += (desiredY - pos.y) * Math.min(1, dt * 3.0);
 
         agent.group.rotation.y = agent.heading;
         agent.group.rotation.z = THREE.MathUtils.clamp(-turnRate * 0.12, -0.18, 0.18);
@@ -1133,6 +1205,17 @@ export class KoiPond3D {
             // Update koi fish
             for (const agent of this.koiAgents) {
                 this.updateKoiAgent(agent, dt);
+            }
+
+            // Bob floating food pellets
+            for (let i = this.foodPellets.length - 1; i >= 0; i--) {
+                const p = this.foodPellets[i];
+                p.age += dt;
+                p.mesh.position.y = 0.008 + Math.sin(this.elapsed * 2.2 + p.phase) * 0.006;
+                if (p.age > 25) {
+                    this.scene.remove(p.mesh);
+                    this.foodPellets.splice(i, 1);
+                }
             }
 
             // Subtle lily pad bobbing & reed sway
@@ -1232,6 +1315,7 @@ export function initKoiPonds() {
 
             const dayBtn = document.getElementById('pond-day-btn');
             const nightBtn = document.getElementById('pond-night-btn');
+            const feedBtn = document.getElementById('pond-feed-btn');
             const rippleBtn = document.getElementById('pond-ripple-btn');
             const resetBtn = document.getElementById('pond-reset-btn');
 
@@ -1250,6 +1334,11 @@ export function initKoiPonds() {
                 nightBtn.addEventListener('click', () => setModeUI('night'));
             }
 
+            if (feedBtn) {
+                feedBtn.addEventListener('click', () => {
+                    showcaseInstance.dropFoodPellets((Math.random() - 0.5) * 1.4, (Math.random() - 0.5) * 1.4, 8);
+                });
+            }
             if (rippleBtn) {
                 rippleBtn.addEventListener('click', () => showcaseInstance.triggerCenterRipple());
             }
