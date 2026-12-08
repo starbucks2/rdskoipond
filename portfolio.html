@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="RDS project portfolio — featured koi pond and landscaping builds across the Philippines.">
+    <meta name="description" content="RDS project portfolio — featured koi pond, filtration, and landscaping builds across the Philippines.">
     <title>Portfolio | RDS Koi and Bonsai Center</title>
     <link rel="icon" href="assets/rds-logo.webp" type="image/webp">
     <link rel="apple-touch-icon" href="assets/rds-logo.webp">
@@ -12,135 +12,186 @@
     <meta property="og:title" content="Portfolio | RDS Koi and Bonsai Center">
     <meta property="og:description" content="RDS project portfolio — featured koi pond and landscaping builds across the Philippines.">
     <meta property="og:image" content="assets/rds-banner.webp">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     colors: {
-                        'rds-bg': '#F9F8F6',
-                        'rds-green': '#2A431F',
-                        'rds-text': '#1A1A1A'
+                        'rds-forest': '#102A22',
+                        'rds-emerald': '#173D30',
+                        'rds-gold': '#C5A15B',
+                        'rds-ivory': '#F5F1E8',
+                        'rds-charcoal': '#151A18'
                     },
                     fontFamily: {
-                        'serif': ['"Playfair Display"', 'serif'],
+                        'serif': ['"Cormorant Garamond"', 'Georgia', 'serif'],
                         'sans': ['Inter', 'sans-serif']
                     }
                 }
             }
         }
     </script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
-<body class="bg-rds-bg text-rds-text font-sans antialiased">
+<body class="bg-rds-ivory text-rds-charcoal font-sans antialiased">
 
     <a href="#main" class="skip-link">Skip to main content</a>
 
     <header>
-        <nav class="site-nav fixed w-full top-0 px-8 py-4 flex justify-between items-center z-50" aria-label="Main navigation">
-            <a href="index.html" class="flex items-center gap-4">
-                <img src="assets/rds-logo.webp" alt="RDS Logo" class="h-12 w-12 object-cover rounded-full border border-gray-300">
-                <span class="font-serif font-semibold text-lg tracking-wider">RDS KOI & BONSAI</span>
+        <nav class="site-nav site-nav--solid fixed w-full top-0 px-6 md:px-12 py-4 flex justify-between items-center z-50" aria-label="Main navigation">
+            <a href="index.html" class="flex items-center gap-3.5 group">
+                <img src="assets/rds-logo.webp" alt="RDS Logo" class="h-11 w-11 md:h-12 md:w-12 object-cover rounded-full border border-rds-gold/50 bg-white">
+                <div class="leading-tight">
+                    <span class="font-serif font-semibold text-base md:text-lg tracking-[0.14em] text-white block">RDS KOI &amp; BONSAI</span>
+                    <span class="text-[10px] tracking-[0.26em] uppercase text-rds-gold/90 hidden sm:block">Center · Est. 2018</span>
+                </div>
             </a>
-            <div class="hidden md:flex gap-12 text-sm tracking-widest uppercase">
-                <a href="index.html">Home</a>
-                <a href="services.html">Services</a>
-                <a href="portfolio.html" class="nav-link-active">Portfolio</a>
-                <a href="learn/index.html">Learn</a>
-                <a href="about.html">About</a>
-                <a href="contact.html">Contact</a>
+            <div class="hidden lg:flex items-center gap-9">
+                <a href="index.html" class="nav-link-item">Home</a>
+                <a href="services.html" class="nav-link-item">Services</a>
+                <a href="portfolio.html" class="nav-link-item nav-link-active">Portfolio</a>
+                <a href="learn/index.html" class="nav-link-item">Learn</a>
+                <a href="about.html" class="nav-link-item">About</a>
+                <a href="contact.html" class="nav-link-item">Contact</a>
+                <a href="contact.html" class="ml-2 px-5 py-2.5 bg-rds-gold text-rds-forest text-xs font-semibold tracking-[0.18em] uppercase border border-rds-gold hover:bg-[#d4b26f] transition-all">Get a Quote</a>
             </div>
-            <button type="button" class="nav-toggle md:hidden" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+            <button type="button" class="nav-toggle lg:hidden" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
                 <span class="nav-toggle-bar"></span>
                 <span class="nav-toggle-bar"></span>
                 <span class="nav-toggle-bar"></span>
             </button>
         </nav>
-        <div id="mobile-nav" class="mobile-nav md:hidden" aria-hidden="true">
+        <div id="mobile-nav" class="mobile-nav lg:hidden" aria-hidden="true">
             <a href="index.html">Home</a>
             <a href="services.html">Services</a>
             <a href="portfolio.html" class="nav-link-active">Portfolio</a>
             <a href="learn/index.html">Learn</a>
             <a href="about.html">About</a>
             <a href="contact.html">Contact</a>
+            <a href="contact.html" class="mt-4 btn-gold">Get a Quote</a>
         </div>
     </header>
 
     <main id="main">
-        <section class="page-hero px-8 md:px-24 max-w-7xl mx-auto text-center">
-            <span class="uppercase tracking-widest text-sm text-gray-500 mb-4 block">Portfolio</span>
-            <h1 class="font-serif text-4xl md:text-5xl mb-6">Featured Projects</h1>
-            <p class="font-light text-gray-600 max-w-2xl mx-auto leading-relaxed">
-                A selection of custom pond, filtration, and landscaping work completed for clients across the Philippines.
-            </p>
+        <section class="page-hero-luxury px-6 md:px-16 lg:px-24 text-center">
+            <div class="max-w-4xl mx-auto">
+                <span class="text-xs uppercase tracking-[0.25em] text-rds-gold font-semibold block mb-4">Portfolio</span>
+                <h1 class="font-serif text-4xl sm:text-6xl text-white mb-6">Featured Projects</h1>
+                <div class="gold-hairline w-28 mx-auto mb-6"></div>
+                <p class="font-light text-rds-ivory/80 max-w-2xl mx-auto leading-relaxed">
+                    A selection of custom koi pond, filtration, and landscaping work completed for residential, commercial, and public landmark clients across the Philippines.
+                </p>
+            </div>
         </section>
 
-        <section class="pb-24 px-8 md:px-24">
-            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-16">
-                <article class="gallery-item pb-4" tabindex="0" role="button" aria-label="View Hundred Islands National Park project"
+        <section class="py-16 lg:py-24 px-6 md:px-16 lg:px-24 max-w-7xl mx-auto">
+            <div class="flex flex-wrap justify-center gap-2.5 mb-14" role="group" aria-label="Filter projects by category">
+                <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">All Projects</button>
+                <button type="button" class="filter-pill" data-filter="public" aria-pressed="false">Public &amp; Recreation</button>
+                <button type="button" class="filter-pill" data-filter="commercial" aria-pressed="false">Commercial</button>
+                <button type="button" class="filter-pill" data-filter="residential" aria-pressed="false">Residential</button>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-12">
+                <article class="gallery-item group bg-white border border-rds-forest/10 overflow-hidden shadow-sm hover:shadow-xl"
+                    data-category="public" tabindex="0" role="button" aria-label="View Hundred Islands National Park project"
                     data-project-title="Hundred Islands National Park"
                     data-project-location="Alaminos City, Pangasinan"
                     data-project-images='["assets/projects/hundred-islands/hundred-islands-1.webp","assets/projects/hundred-islands/hundred-islands-2.webp","assets/projects/hundred-islands/hundred-islands-3.webp","assets/projects/hundred-islands/hundred-islands-4.webp","assets/projects/hundred-islands/hundred-islands-5.webp","assets/projects/hundred-islands/hundred-islands-6.webp","assets/projects/hundred-islands/hundred-islands-7.webp","assets/projects/hundred-islands/hundred-islands-8.webp"]'>
-                    <div class="portfolio-card__media h-[28rem] overflow-hidden mb-6 bg-gray-100">
+                    <div class="h-80 sm:h-96 overflow-hidden relative bg-rds-forest">
                         <img src="assets/projects/hundred-islands/hundred-islands-1.webp" class="w-full h-full object-cover gallery-img" alt="Hundred Islands National Park water feature" loading="lazy">
+                        <span class="absolute top-4 right-4 px-3 py-1 glass-dark text-rds-ivory text-[11px] uppercase tracking-[0.18em]">8 Photos</span>
                     </div>
-                    <p class="text-xs uppercase tracking-widest text-rds-green mb-2">Public & Recreation</p>
-                    <h2 class="font-serif text-2xl mb-2">Hundred Islands National Park</h2>
-                    <p class="text-sm text-gray-500 uppercase tracking-widest">Alaminos City, Pangasinan</p>
+                    <div class="p-8">
+                        <p class="text-xs uppercase tracking-[0.18em] text-rds-gold font-semibold mb-2">Public &amp; Recreation</p>
+                        <h2 class="font-serif text-3xl text-rds-forest mb-1">Hundred Islands National Park</h2>
+                        <p class="text-xs text-rds-charcoal/60 uppercase tracking-[0.16em] mb-3">Alaminos City, Pangasinan</p>
+                        <p class="text-sm text-rds-charcoal/75 font-light">Tiered stone waterfalls, koi pond, and sculpted bonsai island garden installation.</p>
+                    </div>
                 </article>
 
-                <article class="gallery-item pb-4" tabindex="0" role="button" aria-label="View Batangas Lakelands project"
+                <article class="gallery-item group bg-white border border-rds-forest/10 overflow-hidden shadow-sm hover:shadow-xl"
+                    data-category="commercial public" tabindex="0" role="button" aria-label="View Batangas Lakelands project"
                     data-project-title="Batangas Lakelands"
                     data-project-location="Balete, Batangas"
                     data-project-images='["assets/projects/batangas-lakelands/batangas-lakelands-1.webp","assets/projects/batangas-lakelands/batangas-lakelands-2.webp","assets/projects/batangas-lakelands/batangas-lakelands-3.webp","assets/projects/batangas-lakelands/batangas-lakelands-4.webp","assets/projects/batangas-lakelands/batangas-lakelands-5.webp","assets/projects/batangas-lakelands/batangas-lakelands-6.webp"]'>
-                    <div class="portfolio-card__media h-[28rem] overflow-hidden mb-6 bg-gray-100">
+                    <div class="h-80 sm:h-96 overflow-hidden relative bg-rds-forest">
                         <img src="assets/projects/batangas-lakelands/batangas-lakelands-1.webp" class="w-full h-full object-cover gallery-img" alt="Batangas Lakelands landscape work" loading="lazy">
+                        <span class="absolute top-4 right-4 px-3 py-1 glass-dark text-rds-ivory text-[11px] uppercase tracking-[0.18em]">6 Photos</span>
                     </div>
-                    <p class="text-xs uppercase tracking-widest text-rds-green mb-2">Commercial & Recreation</p>
-                    <h2 class="font-serif text-2xl mb-2">Batangas Lakelands</h2>
-                    <p class="text-sm text-gray-500 uppercase tracking-widest">Balete, Batangas</p>
+                    <div class="p-8">
+                        <p class="text-xs uppercase tracking-[0.18em] text-rds-gold font-semibold mb-2">Commercial &amp; Recreation</p>
+                        <h2 class="font-serif text-3xl text-rds-forest mb-1">Batangas Lakelands</h2>
+                        <p class="text-xs text-rds-charcoal/60 uppercase tracking-[0.16em] mb-3">Balete, Batangas</p>
+                        <p class="text-sm text-rds-charcoal/75 font-light">Expansive resort water feature with natural rock cascade, bonsai pedestals, and garden paths.</p>
+                    </div>
                 </article>
 
-                <article class="gallery-item pb-4" tabindex="0" role="button" aria-label="View Luxury Private Residences project"
+                <article class="gallery-item group bg-white border border-rds-forest/10 overflow-hidden shadow-sm hover:shadow-xl"
+                    data-category="residential" tabindex="0" role="button" aria-label="View Luxury Private Residences project"
                     data-project-title="Luxury Private Residences"
                     data-project-location="Residential Estates"
                     data-project-images='["assets/projects/luxury-residences/luxury-residences-1.webp","assets/projects/luxury-residences/luxury-residences-3.webp","assets/projects/luxury-residences/luxury-residences-4.webp","assets/projects/luxury-residences/luxury-residences-5.webp","assets/projects/luxury-residences/luxury-residences-6.webp","assets/projects/luxury-residences/luxury-residences-7.webp","assets/projects/luxury-residences/luxury-residences-8.webp","assets/projects/luxury-residences/luxury-residences-9.webp","assets/projects/luxury-residences/luxury-residences-10.webp","assets/projects/luxury-residences/luxury-residences-11.webp"]'>
-                    <div class="portfolio-card__media h-[28rem] overflow-hidden mb-6 bg-gray-100">
+                    <div class="h-80 sm:h-96 overflow-hidden relative bg-rds-forest">
                         <img src="assets/projects/luxury-residences/luxury-residences-1.webp" class="w-full h-full object-cover gallery-img" alt="Luxury private residence landscape and water feature" loading="lazy">
+                        <span class="absolute top-4 right-4 px-3 py-1 glass-dark text-rds-ivory text-[11px] uppercase tracking-[0.18em]">10 Photos</span>
                     </div>
-                    <p class="text-xs uppercase tracking-widest text-rds-green mb-2">Residential</p>
-                    <h2 class="font-serif text-2xl mb-2">Luxury Private Residences</h2>
-                    <p class="text-sm text-gray-500 uppercase tracking-widest">High-End Private Properties</p>
+                    <div class="p-8">
+                        <p class="text-xs uppercase tracking-[0.18em] text-rds-gold font-semibold mb-2">Residential</p>
+                        <h2 class="font-serif text-3xl text-rds-forest mb-1">Luxury Private Residences</h2>
+                        <p class="text-xs text-rds-charcoal/60 uppercase tracking-[0.16em] mb-3">High-End Private Properties</p>
+                        <p class="text-sm text-rds-charcoal/75 font-light">Custom residential koi ponds engineered with multi-chamber biological filtration and landscaped islands.</p>
+                    </div>
                 </article>
 
-                <article class="gallery-item pb-4" tabindex="0" role="button" aria-label="View Commercial and Mixed-Use Developments project"
-                    data-project-title="Commercial & Mixed-Use Developments"
-                    data-project-location="Malls & Condominiums"
+                <article class="gallery-item group bg-white border border-rds-forest/10 overflow-hidden shadow-sm hover:shadow-xl"
+                    data-category="commercial" tabindex="0" role="button" aria-label="View Commercial and Mixed-Use Developments project"
+                    data-project-title="Commercial &amp; Mixed-Use Developments"
+                    data-project-location="Malls &amp; Condominiums"
                     data-project-images='["assets/projects/commercial-developments/commercial-developments-1.webp","assets/projects/commercial-developments/commercial-developments-3.webp","assets/projects/commercial-developments/commercial-developments-4.webp","assets/projects/commercial-developments/commercial-developments-5.webp","assets/projects/commercial-developments/commercial-developments-6.webp","assets/projects/commercial-developments/commercial-developments-7.webp","assets/projects/commercial-developments/commercial-developments-9.webp","assets/projects/commercial-developments/commercial-developments-10.webp","assets/projects/commercial-developments/commercial-developments-11.webp","assets/projects/commercial-developments/commercial-developments-12.webp","assets/projects/commercial-developments/commercial-developments-13.webp"]'>
-                    <div class="portfolio-card__media h-[28rem] overflow-hidden mb-6 bg-gray-100">
-                        <img src="assets/projects/commercial-developments/commercial-developments-1.webp" class="w-full h-full object-cover gallery-img" alt="Commercial and mixed-use property landscape installation" loading="lazy">
+                    <div class="h-80 sm:h-96 overflow-hidden relative bg-rds-forest">
+                        <img src="assets/projects/commercial-developments/commercial-developments-11.webp" class="w-full h-full object-cover gallery-img" alt="Commercial and mixed-use property landscape installation" loading="lazy">
+                        <span class="absolute top-4 right-4 px-3 py-1 glass-dark text-rds-ivory text-[11px] uppercase tracking-[0.18em]">11 Photos</span>
                     </div>
-                    <p class="text-xs uppercase tracking-widest text-rds-green mb-2">Commercial</p>
-                    <h2 class="font-serif text-2xl mb-2">Commercial & Mixed-Use Developments</h2>
-                    <p class="text-sm text-gray-500 uppercase tracking-widest">Malls & Condominiums</p>
+                    <div class="p-8">
+                        <p class="text-xs uppercase tracking-[0.18em] text-rds-gold font-semibold mb-2">Commercial</p>
+                        <h2 class="font-serif text-3xl text-rds-forest mb-1">Commercial &amp; Mixed-Use Developments</h2>
+                        <p class="text-xs text-rds-charcoal/60 uppercase tracking-[0.16em] mb-3">Malls &amp; Condominiums</p>
+                        <p class="text-sm text-rds-charcoal/75 font-light">Architectural water walls, reflection basins, and sky-deck botanical landscaping.</p>
+                    </div>
                 </article>
             </div>
         </section>
     </main>
 
-    <footer class="bg-gray-100 pt-16 pb-12 px-8 flex flex-col items-center border-t border-gray-200">
-        <img src="assets/rds-banner.webp" alt="RDS Koi and Bonsai Center banner" class="max-w-2xl w-full h-auto object-contain mb-12 shadow-sm">
-        <div class="text-center font-light text-gray-600 text-sm">
-            <p class="mb-2">Metro Manila, Philippines</p>
-            <p class="mb-4">Professional Custom Pond Construction & Maintenance</p>
-            <p class="mb-2">
-                <a href="mailto:rdskoiandbonsaicenter@gmail.com" class="text-rds-green underline underline-offset-4 break-all">rdskoiandbonsaicenter@gmail.com</a>
-            </p>
-            <p class="mb-8">
-                <a href="https://web.facebook.com/rdskoiandbonsai" class="text-rds-green underline underline-offset-4" target="_blank" rel="noopener noreferrer">Follow us on Facebook</a>
-            </p>
+    <footer class="bg-rds-forest text-rds-ivory pt-16 pb-10 px-6 md:px-16 lg:px-24 border-t border-rds-gold/30">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8 pb-8 border-b border-rds-gold/20">
+            <div class="flex items-center gap-4">
+                <img src="assets/rds-logo.webp" alt="RDS Logo" class="h-12 w-12 rounded-full object-cover border border-rds-gold/50 bg-white">
+                <div>
+                    <p class="font-serif text-lg tracking-wider text-white">RDS Koi and Bonsai Center</p>
+                    <p class="text-xs text-rds-gold uppercase tracking-widest">Metro Manila, Philippines</p>
+                </div>
+            </div>
+            <div class="flex flex-wrap justify-center gap-6 text-xs uppercase tracking-[0.16em]">
+                <a href="index.html" class="hover:text-rds-gold transition-colors">Home</a>
+                <a href="services.html" class="hover:text-rds-gold transition-colors">Services</a>
+                <a href="portfolio.html" class="text-rds-gold">Portfolio</a>
+                <a href="learn/index.html" class="hover:text-rds-gold transition-colors">Learn</a>
+                <a href="about.html" class="hover:text-rds-gold transition-colors">About</a>
+                <a href="contact.html" class="hover:text-rds-gold transition-colors">Contact</a>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-rds-ivory/65">
             <p>&copy; 2026 RDS Koi and Bonsai Center. All Rights Reserved.</p>
+            <div class="flex items-center gap-6">
+                <a href="mailto:rdskoiandbonsaicenter@gmail.com" class="text-rds-gold underline underline-offset-4">rdskoiandbonsaicenter@gmail.com</a>
+                <a href="https://web.facebook.com/rdskoiandbonsai" target="_blank" rel="noopener noreferrer" class="hover:text-rds-gold transition-colors">Facebook</a>
+            </div>
         </div>
     </footer>
 
@@ -152,13 +203,15 @@
             <button type="button" class="lightbox-next" aria-label="Next image">&#8250;</button>
             <div class="lightbox-caption">
                 <h3 id="lightbox-title"></h3>
-                <p id="lightbox-location"></p>
+                <p><span id="lightbox-location"></span> <span class="mx-2 text-rds-ivory/40">·</span> <span id="lightbox-counter"></span></p>
             </div>
         </div>
     </div>
 
-    <script src="js/site.js"></script>
-    <script src="js/portfolio-images.js"></script>
-    <script src="js/lightbox.js"></script>
+    <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="js/site.js" defer></script>
+    <script src="js/lightbox.js" defer></script>
 </body>
 </html>

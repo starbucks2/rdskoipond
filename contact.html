@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Contact RDS Koi and Bonsai Center — inquire about custom pond construction and landscaping.">
+    <meta name="description" content="Contact RDS Koi and Bonsai Center — inquire about custom pond construction, filtration systems, and landscaping in the Philippines.">
     <title>Contact | RDS Koi and Bonsai Center</title>
     <link rel="icon" href="assets/rds-logo.webp" type="image/webp">
     <link rel="apple-touch-icon" href="assets/rds-logo.webp">
@@ -12,52 +12,60 @@
     <meta property="og:title" content="Contact | RDS Koi and Bonsai Center">
     <meta property="og:description" content="Contact RDS Koi and Bonsai Center — inquire about custom pond construction and landscaping.">
     <meta property="og:image" content="assets/rds-banner.webp">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     colors: {
-                        'rds-bg': '#F9F8F6',
-                        'rds-green': '#2A431F',
-                        'rds-text': '#1A1A1A'
+                        'rds-forest': '#102A22',
+                        'rds-emerald': '#173D30',
+                        'rds-gold': '#C5A15B',
+                        'rds-ivory': '#F5F1E8',
+                        'rds-charcoal': '#151A18'
                     },
                     fontFamily: {
-                        'serif': ['"Playfair Display"', 'serif'],
+                        'serif': ['"Cormorant Garamond"', 'Georgia', 'serif'],
                         'sans': ['Inter', 'sans-serif']
                     }
                 }
             }
         }
     </script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
-<body class="bg-rds-bg text-rds-text font-sans antialiased">
+<body class="bg-rds-ivory text-rds-charcoal font-sans antialiased">
 
     <a href="#main" class="skip-link">Skip to main content</a>
 
     <header>
-        <nav class="site-nav fixed w-full top-0 px-8 py-4 flex justify-between items-center z-50" aria-label="Main navigation">
-            <a href="index.html" class="flex items-center gap-4">
-                <img src="assets/rds-logo.webp" alt="RDS Logo" class="h-12 w-12 object-cover rounded-full border border-gray-300">
-                <span class="font-serif font-semibold text-lg tracking-wider">RDS KOI & BONSAI</span>
+        <nav class="site-nav site-nav--solid fixed w-full top-0 px-6 md:px-12 py-4 flex justify-between items-center z-50" aria-label="Main navigation">
+            <a href="index.html" class="flex items-center gap-3.5 group">
+                <img src="assets/rds-logo.webp" alt="RDS Logo" class="h-11 w-11 md:h-12 md:w-12 object-cover rounded-full border border-rds-gold/50 bg-white">
+                <div class="leading-tight">
+                    <span class="font-serif font-semibold text-base md:text-lg tracking-[0.14em] text-white block">RDS KOI &amp; BONSAI</span>
+                    <span class="text-[10px] tracking-[0.26em] uppercase text-rds-gold/90 hidden sm:block">Center · Est. 2018</span>
+                </div>
             </a>
-            <div class="hidden md:flex gap-12 text-sm tracking-widest uppercase">
-                <a href="index.html">Home</a>
-                <a href="services.html">Services</a>
-                <a href="portfolio.html">Portfolio</a>
-                <a href="learn/index.html">Learn</a>
-                <a href="about.html">About</a>
-                <a href="contact.html" class="nav-link-active">Contact</a>
+            <div class="hidden lg:flex items-center gap-9">
+                <a href="index.html" class="nav-link-item">Home</a>
+                <a href="services.html" class="nav-link-item">Services</a>
+                <a href="portfolio.html" class="nav-link-item">Portfolio</a>
+                <a href="learn/index.html" class="nav-link-item">Learn</a>
+                <a href="about.html" class="nav-link-item">About</a>
+                <a href="contact.html" class="nav-link-item nav-link-active">Contact</a>
+                <a href="#rds-inquiry-form" class="ml-2 px-5 py-2.5 bg-rds-gold text-rds-forest text-xs font-semibold tracking-[0.18em] uppercase border border-rds-gold hover:bg-[#d4b26f] transition-all">Get a Quote</a>
             </div>
-            <button type="button" class="nav-toggle md:hidden" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+            <button type="button" class="nav-toggle lg:hidden" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
                 <span class="nav-toggle-bar"></span>
                 <span class="nav-toggle-bar"></span>
                 <span class="nav-toggle-bar"></span>
             </button>
         </nav>
-        <div id="mobile-nav" class="mobile-nav md:hidden" aria-hidden="true">
+        <div id="mobile-nav" class="mobile-nav lg:hidden" aria-hidden="true">
             <a href="index.html">Home</a>
             <a href="services.html">Services</a>
             <a href="portfolio.html">Portfolio</a>
@@ -68,67 +76,147 @@
     </header>
 
     <main id="main">
-        <section class="page-hero px-8 md:px-24 max-w-7xl mx-auto text-center">
-            <span class="uppercase tracking-widest text-sm text-gray-500 mb-4 block">Contact Us</span>
-            <h1 class="font-serif text-4xl md:text-5xl mb-6">Get in Touch</h1>
-            <p class="font-light text-gray-600 max-w-2xl mx-auto leading-relaxed">
-                Interested in a custom pond, filtration upgrade, or maintenance service? Reach out and we'll discuss what works for your space and budget.
-            </p>
+        <section class="page-hero-luxury px-6 md:px-16 lg:px-24 text-center">
+            <div class="max-w-4xl mx-auto">
+                <span class="text-xs uppercase tracking-[0.25em] text-rds-gold font-semibold block mb-4">Contact Us</span>
+                <h1 class="font-serif text-4xl sm:text-6xl text-white mb-6">Get in Touch</h1>
+                <div class="gold-hairline w-28 mx-auto mb-6"></div>
+                <p class="font-light text-rds-ivory/80 max-w-2xl mx-auto leading-relaxed">
+                    Interested in a custom pond, biological filtration upgrade, or maintenance service? Reach out and we'll discuss what works for your space and budget.
+                </p>
+            </div>
         </section>
 
-        <section class="pb-24 px-8 md:px-24 max-w-3xl mx-auto">
-            <div class="text-center mb-12">
-                <img src="assets/rds-banner.webp" alt="RDS Koi and Bonsai Center banner" class="w-full h-auto object-contain shadow-sm">
-            </div>
+        <section class="py-20 px-6 md:px-16 lg:px-24 max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                <div class="lg:col-span-5 space-y-6">
+                    <img src="assets/rds-banner.webp" alt="RDS Koi and Bonsai Center banner" class="w-full h-auto object-contain border border-rds-gold/40 bg-white shadow-sm">
 
-            <div class="flex flex-col sm:flex-row gap-4 justify-center mb-12">
-                <a href="https://web.facebook.com/rdskoiandbonsai" class="bg-rds-green text-white px-8 py-4 uppercase tracking-widest text-sm text-center hover:bg-opacity-90 transition-all" target="_blank" rel="noopener noreferrer">Message on Facebook</a>
-                <button type="button" id="share-btn" class="border border-rds-green text-rds-green px-8 py-4 uppercase tracking-widest text-sm hover:bg-rds-green hover:text-white transition-all">Copy Page Link</button>
-            </div>
-            <p id="share-feedback" class="text-sm text-rds-green text-center mb-12 hidden" role="status">Link copied to clipboard.</p>
+                    <div class="flex flex-col sm:flex-row gap-3">
+                        <a href="https://web.facebook.com/rdskoiandbonsai" class="btn-forest flex-1 text-center" target="_blank" rel="noopener noreferrer">
+                            <i data-lucide="facebook" class="w-4 h-4"></i>
+                            <span>Message on Facebook</span>
+                        </a>
+                        <button type="button" id="share-btn" class="px-6 py-4 border border-rds-forest text-rds-forest text-xs uppercase tracking-[0.16em] hover:bg-rds-forest hover:text-white transition-all">Copy Page Link</button>
+                    </div>
+                    <p id="share-feedback" class="text-xs text-rds-emerald hidden" role="status"></p>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-center md:text-left">
-                <div class="p-8 bg-white border border-gray-100 min-w-0">
-                    <h2 class="font-serif text-xl mb-3">Email</h2>
-                    <p class="font-light text-gray-600">
-                        <a href="mailto:rdskoiandbonsaicenter@gmail.com" class="text-rds-green underline underline-offset-4 break-all">rdskoiandbonsaicenter@gmail.com</a>
-                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4">
+                        <div class="p-6 bg-white border border-rds-forest/10">
+                            <h2 class="font-serif text-xl text-rds-forest mb-1">Email</h2>
+                            <a href="mailto:rdskoiandbonsaicenter@gmail.com" class="text-sm text-rds-emerald underline underline-offset-4 break-all">rdskoiandbonsaicenter@gmail.com</a>
+                        </div>
+                        <div class="p-6 bg-white border border-rds-forest/10">
+                            <h2 class="font-serif text-xl text-rds-forest mb-1">Location</h2>
+                            <p class="text-sm text-rds-charcoal/80">Metro Manila, Philippines</p>
+                            <p class="text-xs text-rds-charcoal/60 mt-1">Serving clients across Metro Manila and beyond.</p>
+                        </div>
+                        <div class="p-6 bg-white border border-rds-forest/10">
+                            <h2 class="font-serif text-xl text-rds-forest mb-1">Phone</h2>
+                            <p class="text-xs text-rds-charcoal/65 italic">Phone number coming soon — message us on Facebook or email in the meantime.</p>
+                        </div>
+                    </div>
                 </div>
-                <div class="p-8 bg-white border border-gray-100 min-w-0">
-                    <h2 class="font-serif text-xl mb-3">Phone</h2>
-                    <p class="font-light text-gray-500 italic">Phone number coming soon — message us on Facebook or email in the meantime.</p>
-                </div>
-                <div class="p-8 bg-white border border-gray-100 min-w-0">
-                    <h2 class="font-serif text-xl mb-3">Location</h2>
-                    <p class="font-light text-gray-600">Metro Manila, Philippines</p>
-                    <p class="font-light text-gray-600 text-sm mt-2">Serving clients across Metro Manila and beyond, including projects outside the region.</p>
-                </div>
-                <div class="p-8 bg-white border border-gray-100 min-w-0">
-                    <h2 class="font-serif text-xl mb-3">Services</h2>
-                    <p class="font-light text-gray-600">Custom pond construction, filtration systems, maintenance, bonsai landscaping, swimming pools, and playground installations.</p>
-                    <p class="font-light text-gray-600 text-sm mt-2">
-                        <a href="services.html" class="text-rds-green underline underline-offset-4">View all services</a>
-                    </p>
+
+                <div class="lg:col-span-7">
+                    <form id="rds-inquiry-form" novalidate class="bg-white p-8 sm:p-10 lg:p-12 border border-rds-forest/15 shadow-sm">
+                        <h2 class="font-serif text-3xl text-rds-forest mb-2">Project &amp; Service Inquiry</h2>
+                        <p class="text-xs text-rds-charcoal/65 font-light mb-8">Fields marked with * are required.</p>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label for="inquiry-name" class="block text-xs uppercase tracking-[0.16em] text-rds-forest font-medium mb-2">Full Name *</label>
+                                <input id="inquiry-name" name="fullName" type="text" required autocomplete="name" placeholder="Juan Dela Cruz" class="w-full px-4 py-3 bg-rds-ivory/60 border border-rds-forest/20 text-sm text-rds-charcoal">
+                                <p id="inquiry-name-error" class="hidden text-xs text-red-600 mt-1.5" role="alert"></p>
+                            </div>
+                            <div>
+                                <label for="inquiry-email" class="block text-xs uppercase tracking-[0.16em] text-rds-forest font-medium mb-2">Email Address *</label>
+                                <input id="inquiry-email" name="email" type="email" required autocomplete="email" placeholder="you@example.com" class="w-full px-4 py-3 bg-rds-ivory/60 border border-rds-forest/20 text-sm text-rds-charcoal">
+                                <p id="inquiry-email-error" class="hidden text-xs text-red-600 mt-1.5" role="alert"></p>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label for="inquiry-phone" class="block text-xs uppercase tracking-[0.16em] text-rds-forest font-medium mb-2">Phone Number</label>
+                                <input id="inquiry-phone" name="phone" type="tel" autocomplete="tel" placeholder="+63 9XX XXX XXXX" class="w-full px-4 py-3 bg-rds-ivory/60 border border-rds-forest/20 text-sm text-rds-charcoal">
+                                <p id="inquiry-phone-error" class="hidden text-xs text-red-600 mt-1.5" role="alert"></p>
+                            </div>
+                            <div>
+                                <label for="inquiry-service" class="block text-xs uppercase tracking-[0.16em] text-rds-forest font-medium mb-2">Service Interested In *</label>
+                                <select id="inquiry-service" name="service" required class="w-full px-4 py-3 bg-rds-ivory/60 border border-rds-forest/20 text-sm text-rds-charcoal">
+                                    <option value="">Select a service...</option>
+                                    <option value="Custom Koi Pond Construction">Custom Koi Pond Construction</option>
+                                    <option value="Biological Filtration Systems">Biological Filtration Systems</option>
+                                    <option value="Pond Renovation and Maintenance">Pond Renovation &amp; Maintenance</option>
+                                    <option value="Water Features and Swimming Pools">Water Features &amp; Swimming Pools</option>
+                                    <option value="Landscape Design and Construction">Landscape Design &amp; Construction</option>
+                                    <option value="Bonsai and Garden Landscaping">Bonsai &amp; Garden Landscaping</option>
+                                </select>
+                                <p id="inquiry-service-error" class="hidden text-xs text-red-600 mt-1.5" role="alert"></p>
+                            </div>
+                        </div>
+
+                        <div class="mb-7">
+                            <label for="inquiry-message" class="block text-xs uppercase tracking-[0.16em] text-rds-forest font-medium mb-2">Message *</label>
+                            <textarea id="inquiry-message" name="message" rows="5" required placeholder="Share your property location, pond or landscape vision, and preferred timeline..." class="w-full px-4 py-3 bg-rds-ivory/60 border border-rds-forest/20 text-sm text-rds-charcoal"></textarea>
+                            <p id="inquiry-message-error" class="hidden text-xs text-red-600 mt-1.5" role="alert"></p>
+                        </div>
+
+                        <button type="submit" class="btn-gold">
+                            <span>Submit Inquiry</span>
+                            <i data-lucide="send" class="w-4 h-4"></i>
+                        </button>
+
+                        <div id="form-status" class="hidden mt-6 p-5 bg-rds-ivory border border-rds-gold/50" role="status" aria-live="polite">
+                            <p id="form-status-title" class="font-serif text-xl text-rds-forest mb-1"></p>
+                            <p id="form-status-desc" class="text-xs text-rds-charcoal/75 leading-relaxed mb-4"></p>
+                            <div id="form-status-actions" class="hidden flex flex-wrap gap-3">
+                                <a id="form-mailto-link" href="mailto:rdskoiandbonsaicenter@gmail.com" class="btn-gold text-xs py-2.5 px-5">
+                                    <span>Send via Email App</span>
+                                    <i data-lucide="mail" class="w-3.5 h-3.5"></i>
+                                </a>
+                                <button type="button" id="form-copy-btn" class="px-5 py-2.5 border border-rds-forest text-rds-forest text-xs uppercase tracking-[0.16em] hover:bg-rds-forest hover:text-white transition-colors">
+                                    Copy Inquiry Text
+                                </button>
+                            </div>
+                        </div>
+                    </form>
                 </div>
             </div>
         </section>
     </main>
 
-    <footer class="bg-gray-100 pt-16 pb-12 px-8 flex flex-col items-center border-t border-gray-200">
-        <img src="assets/rds-banner.webp" alt="RDS Koi and Bonsai Center banner" class="max-w-2xl w-full h-auto object-contain mb-12 shadow-sm">
-        <div class="text-center font-light text-gray-600 text-sm">
-            <p class="mb-2">Metro Manila, Philippines</p>
-            <p class="mb-4">Professional Custom Pond Construction & Maintenance</p>
-            <p class="mb-2">
-                <a href="mailto:rdskoiandbonsaicenter@gmail.com" class="text-rds-green underline underline-offset-4 break-all">rdskoiandbonsaicenter@gmail.com</a>
-            </p>
-            <p class="mb-8">
-                <a href="https://web.facebook.com/rdskoiandbonsai" class="text-rds-green underline underline-offset-4" target="_blank" rel="noopener noreferrer">Follow us on Facebook</a>
-            </p>
+    <footer class="bg-rds-forest text-rds-ivory pt-16 pb-10 px-6 md:px-16 lg:px-24 border-t border-rds-gold/30">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8 pb-8 border-b border-rds-gold/20">
+            <div class="flex items-center gap-4">
+                <img src="assets/rds-logo.webp" alt="RDS Logo" class="h-12 w-12 rounded-full object-cover border border-rds-gold/50 bg-white">
+                <div>
+                    <p class="font-serif text-lg tracking-wider text-white">RDS Koi and Bonsai Center</p>
+                    <p class="text-xs text-rds-gold uppercase tracking-widest">Metro Manila, Philippines</p>
+                </div>
+            </div>
+            <div class="flex flex-wrap justify-center gap-6 text-xs uppercase tracking-[0.16em]">
+                <a href="index.html" class="hover:text-rds-gold transition-colors">Home</a>
+                <a href="services.html" class="hover:text-rds-gold transition-colors">Services</a>
+                <a href="portfolio.html" class="hover:text-rds-gold transition-colors">Portfolio</a>
+                <a href="learn/index.html" class="hover:text-rds-gold transition-colors">Learn</a>
+                <a href="about.html" class="hover:text-rds-gold transition-colors">About</a>
+                <a href="contact.html" class="text-rds-gold">Contact</a>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-rds-ivory/65">
             <p>&copy; 2026 RDS Koi and Bonsai Center. All Rights Reserved.</p>
+            <div class="flex items-center gap-6">
+                <a href="mailto:rdskoiandbonsaicenter@gmail.com" class="text-rds-gold underline underline-offset-4">rdskoiandbonsaicenter@gmail.com</a>
+                <a href="https://web.facebook.com/rdskoiandbonsai" target="_blank" rel="noopener noreferrer" class="hover:text-rds-gold transition-colors">Facebook</a>
+            </div>
         </div>
     </footer>
 
-    <script src="js/site.js"></script>
+    <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="js/site.js" defer></script>
 </body>
 </html>

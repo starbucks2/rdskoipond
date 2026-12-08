@@ -12,128 +12,273 @@
     <meta property="og:title" content="About | RDS Koi and Bonsai Center">
     <meta property="og:description" content="About RDS Koi and Bonsai Center — premium pond construction, aquaculture, and landscaping in the Philippines.">
     <meta property="og:image" content="assets/rds-banner.webp">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     colors: {
-                        'rds-bg': '#F9F8F6',
-                        'rds-green': '#2A431F',
-                        'rds-text': '#1A1A1A'
+                        'rds-forest': '#102A22',
+                        'rds-emerald': '#173D30',
+                        'rds-gold': '#C5A15B',
+                        'rds-ivory': '#F5F1E8',
+                        'rds-charcoal': '#151A18'
                     },
                     fontFamily: {
-                        'serif': ['"Playfair Display"', 'serif'],
+                        'serif': ['"Cormorant Garamond"', 'Georgia', 'serif'],
                         'sans': ['Inter', 'sans-serif']
                     }
                 }
             }
         }
     </script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
-<body class="bg-rds-bg text-rds-text font-sans antialiased">
+<body class="bg-rds-ivory text-rds-charcoal font-sans antialiased">
 
     <a href="#main" class="skip-link">Skip to main content</a>
 
     <header>
-        <nav class="site-nav fixed w-full top-0 px-8 py-4 flex justify-between items-center z-50" aria-label="Main navigation">
-            <a href="index.html" class="flex items-center gap-4">
-                <img src="assets/rds-logo.webp" alt="RDS Logo" class="h-12 w-12 object-cover rounded-full border border-gray-300">
-                <span class="font-serif font-semibold text-lg tracking-wider">RDS KOI & BONSAI</span>
+        <nav class="site-nav site-nav--solid fixed w-full top-0 px-6 md:px-12 py-4 flex justify-between items-center z-50" aria-label="Main navigation">
+            <a href="index.html" class="flex items-center gap-3.5 group">
+                <img src="assets/rds-logo.webp" alt="RDS Logo" class="h-11 w-11 md:h-12 md:w-12 object-cover rounded-full border border-rds-gold/50 bg-white">
+                <div class="leading-tight">
+                    <span class="font-serif font-semibold text-base md:text-lg tracking-[0.14em] text-white block">RDS KOI &amp; BONSAI</span>
+                    <span class="text-[10px] tracking-[0.26em] uppercase text-rds-gold/90 hidden sm:block">Center · Est. 2018</span>
+                </div>
             </a>
-            <div class="hidden md:flex gap-12 text-sm tracking-widest uppercase">
-                <a href="index.html">Home</a>
-                <a href="services.html">Services</a>
-                <a href="portfolio.html">Portfolio</a>
-                <a href="learn/index.html">Learn</a>
-                <a href="about.html" class="nav-link-active">About</a>
-                <a href="contact.html">Contact</a>
+            <div class="hidden lg:flex items-center gap-9">
+                <a href="index.html" class="nav-link-item">Home</a>
+                <a href="services.html" class="nav-link-item">Services</a>
+                <a href="portfolio.html" class="nav-link-item">Portfolio</a>
+                <a href="learn/index.html" class="nav-link-item">Learn</a>
+                <a href="about.html" class="nav-link-item nav-link-active">About</a>
+                <a href="contact.html" class="nav-link-item">Contact</a>
+                <a href="contact.html" class="ml-2 px-5 py-2.5 bg-rds-gold text-rds-forest text-xs font-semibold tracking-[0.18em] uppercase border border-rds-gold hover:bg-[#d4b26f] transition-all">Get a Quote</a>
             </div>
-            <button type="button" class="nav-toggle md:hidden" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+            <button type="button" class="nav-toggle lg:hidden" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
                 <span class="nav-toggle-bar"></span>
                 <span class="nav-toggle-bar"></span>
                 <span class="nav-toggle-bar"></span>
             </button>
         </nav>
-        <div id="mobile-nav" class="mobile-nav md:hidden" aria-hidden="true">
+        <div id="mobile-nav" class="mobile-nav lg:hidden" aria-hidden="true">
             <a href="index.html">Home</a>
             <a href="services.html">Services</a>
             <a href="portfolio.html">Portfolio</a>
             <a href="learn/index.html">Learn</a>
             <a href="about.html" class="nav-link-active">About</a>
             <a href="contact.html">Contact</a>
+            <a href="contact.html" class="mt-4 btn-gold">Get a Quote</a>
         </div>
     </header>
 
     <main id="main">
-        <section class="page-hero px-8 md:px-24 max-w-7xl mx-auto text-center">
-            <span class="uppercase tracking-widest text-sm text-gray-500 mb-4 block">About Us</span>
-            <h1 class="font-serif text-4xl md:text-5xl mb-6">Craftsmanship Rooted in Aquaculture</h1>
-            <p class="font-light text-gray-600 max-w-2xl mx-auto leading-relaxed">
-                RDS Koi and Bonsai Center began as a passion for proper pond systems and grew into a full-service landscaping and aquaculture business trusted across the Philippines.
-            </p>
-        </section>
-
-        <section class="pb-16 px-8 md:px-24 max-w-3xl mx-auto text-center">
-            <p class="font-light text-gray-700 leading-relaxed mb-6">
-                Founded in 2016 and officially registered in 2018, RDS specializes in custom koi ponds, biological filtration, and integrated landscape design. 
-            </p>
-            <p class="font-light text-gray-700 leading-relaxed">
-                Today, the majority of our clients come through personal referrals from satisfied homeowners, fellow hobbyists, and architects who have seen our work on past projects.
-            </p>
-        </section>
-
-        <section class="pb-24 px-8 md:px-24 max-w-7xl mx-auto">
-            <div class="text-center mb-16">
-                <h2 class="font-serif text-3xl">Who We Work With</h2>
+        <section class="page-hero-luxury px-6 md:px-16 lg:px-24 text-center">
+            <div class="max-w-4xl mx-auto">
+                <span class="text-xs uppercase tracking-[0.25em] text-rds-gold font-semibold block mb-4">About Us</span>
+                <h1 class="font-serif text-4xl sm:text-6xl text-white mb-6">Craftsmanship Rooted in Aquaculture</h1>
+                <div class="gold-hairline w-28 mx-auto mb-6"></div>
+                <p class="font-light text-rds-ivory/80 max-w-2xl mx-auto leading-relaxed">
+                    RDS Koi and Bonsai Center began as a passion for proper pond systems and grew into a full-service landscaping and aquaculture business trusted across the Philippines.
+                </p>
             </div>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <article class="client-card p-8 border border-gray-100 bg-white">
-                    <h2 class="font-serif text-2xl mb-3">Homeowners</h2>
-                    <p class="font-light text-gray-600 leading-relaxed">
+        </section>
+
+        <section class="py-20 lg:py-24 px-6 md:px-16 lg:px-24 max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+                <div class="lg:col-span-6 reveal-up">
+                    <div class="aspect-[4/3] overflow-hidden border border-rds-gold/40 shadow-xl bg-rds-forest">
+                        <img src="assets/projects/luxury-residences/luxury-residences-1.webp" alt="Custom residential koi pond pavilion built by RDS Koi and Bonsai Center" class="w-full h-full object-cover" loading="lazy">
+                    </div>
+                </div>
+                <div class="lg:col-span-6 reveal-up">
+                    <span class="text-xs uppercase tracking-[0.25em] text-rds-emerald font-semibold block mb-3">Our Heritage</span>
+                    <h2 class="font-serif text-4xl sm:text-5xl text-rds-forest leading-tight mb-6">
+                        Where Nature Meets <span class="italic text-rds-emerald">Craftsmanship.</span>
+                    </h2>
+                    <div class="w-20 h-[1.5px] bg-rds-gold mb-7"></div>
+                    <p class="font-light text-rds-charcoal/80 leading-relaxed mb-5">
+                        Founded in 2016 and officially registered in 2018 in Metro Manila, RDS specializes in custom koi ponds, professional aquaculture, biological filtration systems, landscape architecture, bonsai and garden design, and pond maintenance and restoration.
+                    </p>
+                    <p class="font-light text-rds-charcoal/80 leading-relaxed mb-8">
+                        Today, the majority of our clients come through personal referrals from satisfied homeowners, fellow hobbyists, and architects who have seen our work on past projects across the Philippines.
+                    </p>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-6 py-6 border-y border-rds-forest/15">
+                        <div>
+                            <p class="font-serif text-3xl text-rds-forest font-semibold" data-counter-target="2016" data-counter-start="2000">2016</p>
+                            <p class="text-[11px] uppercase tracking-[0.18em] text-rds-charcoal/60 mt-1">Founded</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-3xl text-rds-forest font-semibold" data-counter-target="2018" data-counter-start="2000">2018</p>
+                            <p class="text-[11px] uppercase tracking-[0.18em] text-rds-charcoal/60 mt-1">Registered</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-3xl text-rds-forest font-semibold" data-counter-target="6" data-counter-start="0">6</p>
+                            <p class="text-[11px] uppercase tracking-[0.18em] text-rds-charcoal/60 mt-1">Core Services</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-3xl text-rds-forest font-semibold">PH-Wide</p>
+                            <p class="text-[11px] uppercase tracking-[0.18em] text-rds-charcoal/60 mt-1">Project Reach</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="pb-24 px-6 md:px-16 lg:px-24 max-w-7xl mx-auto">
+            <div class="text-center mb-14 reveal-up">
+                <span class="text-xs uppercase tracking-[0.25em] text-rds-gold font-semibold block mb-3">Partnerships</span>
+                <h2 class="font-serif text-4xl text-rds-forest">Who We Work With</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 reveal-group">
+                <article class="service-card reveal-item p-9">
+                    <div class="w-11 h-11 rounded-full bg-rds-ivory border border-rds-gold/40 flex items-center justify-center text-rds-forest mb-6">
+                        <i data-lucide="home" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl text-rds-forest mb-3">Homeowners</h3>
+                    <p class="font-light text-sm text-rds-charcoal/80 leading-relaxed">
                         Clients looking to elevate their property with premium water features, from Feng Shui installations to fully custom koi ponds integrated into their home design.
                     </p>
                 </article>
-                <article class="client-card p-8 border border-gray-100 bg-white">
-                    <h2 class="font-serif text-2xl mb-3">Koi Enthusiasts</h2>
-                    <p class="font-light text-gray-600 leading-relaxed">
+                <article class="service-card reveal-item p-9">
+                    <div class="w-11 h-11 rounded-full bg-rds-ivory border border-rds-gold/40 flex items-center justify-center text-rds-forest mb-6">
+                        <i data-lucide="fish" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl text-rds-forest mb-3">Koi Enthusiasts</h3>
+                    <p class="font-light text-sm text-rds-charcoal/80 leading-relaxed">
                         Hobbyists upgrading from basic setups to high-end ponds with proper depth, circulation, and filtration built to keep fish healthy for years.
                     </p>
                 </article>
-                <article class="client-card p-8 border border-gray-100 bg-white">
-                    <h2 class="font-serif text-2xl mb-3">Architects & Builders</h2>
-                    <p class="font-light text-gray-600 leading-relaxed">
+                <article class="service-card reveal-item p-9">
+                    <div class="w-11 h-11 rounded-full bg-rds-ivory border border-rds-gold/40 flex items-center justify-center text-rds-forest mb-6">
+                        <i data-lucide="compass" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl text-rds-forest mb-3">Architects &amp; Builders</h3>
+                    <p class="font-light text-sm text-rds-charcoal/80 leading-relaxed">
                         Design professionals who partner with RDS during construction to deliver reliable aquaculture and landscaping for their clients' projects.
                     </p>
                 </article>
             </div>
 
-            <div class="mt-16 bg-rds-green text-white py-12 px-8 text-center rounded-sm">
-                <h2 class="font-serif text-2xl mb-4">Our Standard</h2>
-                <p class="font-light max-w-3xl mx-auto opacity-90 leading-relaxed">
+            <div class="mt-16 bg-rds-forest text-rds-ivory py-14 px-8 md:px-14 text-center border border-rds-gold/35 reveal-up">
+                <span class="text-xs uppercase tracking-[0.25em] text-rds-gold font-semibold block mb-3">Non-Negotiable Fundamentals</span>
+                <h2 class="font-serif text-3xl sm:text-4xl text-white mb-5">Our Standard</h2>
+                <p class="font-light max-w-3xl mx-auto text-rds-ivory/85 leading-relaxed mb-8">
                     Every RDS build prioritizes proper filtration and long-term fish health—not just appearance. We work with clients to find the right system for their space and budget, without compromising the fundamentals that keep a pond thriving.
                 </p>
+                <a href="contact.html" class="btn-gold">Discuss Your Project</a>
+            </div>
+        </section>
+
+        <!-- Why Choose RDS -->
+        <section class="py-24 px-6 md:px-16 lg:px-24 bg-rds-emerald text-rds-ivory border-t border-rds-gold/20">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center max-w-2xl mx-auto mb-16 reveal-up">
+                    <span class="text-xs uppercase tracking-[0.25em] text-rds-gold font-semibold block mb-3">The RDS Difference</span>
+                    <h2 class="font-serif text-4xl sm:text-5xl text-white mb-5">Why Choose RDS</h2>
+                    <div class="gold-hairline w-32 mx-auto"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7 reveal-group">
+                    <div class="reveal-item p-8 bg-rds-forest/70 border border-rds-gold/25 hover:border-rds-gold/65 transition-colors">
+                        <div class="w-11 h-11 rounded-full bg-rds-emerald border border-rds-gold/40 flex items-center justify-center text-rds-gold mb-6">
+                            <i data-lucide="award" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl text-white mb-3">Established Expertise</h3>
+                        <p class="text-sm text-rds-ivory/75 font-light leading-relaxed">
+                            Founded in 2016 and registered since 2018, RDS brings years of specialized aquaculture and landscape experience earned largely through personal referrals.
+                        </p>
+                    </div>
+
+                    <div class="reveal-item p-8 bg-rds-forest/70 border border-rds-gold/25 hover:border-rds-gold/65 transition-colors">
+                        <div class="w-11 h-11 rounded-full bg-rds-emerald border border-rds-gold/40 flex items-center justify-center text-rds-gold mb-6">
+                            <i data-lucide="compass" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl text-white mb-3">Quality Craftsmanship</h3>
+                        <p class="text-sm text-rds-ivory/75 font-light leading-relaxed">
+                            Built with disciplined attention to pond depth, structural durability, and finish quality—partnering smoothly with homeowners and architects.
+                        </p>
+                    </div>
+
+                    <div class="reveal-item p-8 bg-rds-forest/70 border border-rds-gold/25 hover:border-rds-gold/65 transition-colors">
+                        <div class="w-11 h-11 rounded-full bg-rds-emerald border border-rds-gold/40 flex items-center justify-center text-rds-gold mb-6">
+                            <i data-lucide="layers" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl text-white mb-3">Professional Filtration Solutions</h3>
+                        <p class="text-sm text-rds-ivory/75 font-light leading-relaxed">
+                            We treat biological and mechanical filtration as non-negotiable, allocating dedicated chamber space so water stays balanced and clear.
+                        </p>
+                    </div>
+
+                    <div class="reveal-item p-8 bg-rds-forest/70 border border-rds-gold/25 hover:border-rds-gold/65 transition-colors">
+                        <div class="w-11 h-11 rounded-full bg-rds-emerald border border-rds-gold/40 flex items-center justify-center text-rds-gold mb-6">
+                            <i data-lucide="pen-tool" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl text-white mb-3">Customized Pond Design</h3>
+                        <p class="text-sm text-rds-ivory/75 font-light leading-relaxed">
+                            Each pond and garden is tailored to your property layout, architectural style, and budget without compromising core aquaculture fundamentals.
+                        </p>
+                    </div>
+
+                    <div class="reveal-item p-8 bg-rds-forest/70 border border-rds-gold/25 hover:border-rds-gold/65 transition-colors">
+                        <div class="w-11 h-11 rounded-full bg-rds-emerald border border-rds-gold/40 flex items-center justify-center text-rds-gold mb-6">
+                            <i data-lucide="map-pin" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl text-white mb-3">Nationwide Project Reach</h3>
+                        <p class="text-sm text-rds-ivory/75 font-light leading-relaxed">
+                            Based in Metro Manila and trusted for residential estates, commercial sites, and landmark parks across the Philippines—from Batangas to Pangasinan.
+                        </p>
+                    </div>
+
+                    <div class="reveal-item p-8 bg-rds-forest/70 border border-rds-gold/25 hover:border-rds-gold/65 transition-colors">
+                        <div class="w-11 h-11 rounded-full bg-rds-emerald border border-rds-gold/40 flex items-center justify-center text-rds-gold mb-6">
+                            <i data-lucide="shield-check" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl text-white mb-3">Long-Term Maintenance Support</h3>
+                        <p class="text-sm text-rds-ivory/75 font-light leading-relaxed">
+                            Our relationship continues after construction with scheduled cleanings, water testing, seasonal checks, and koi health guidance.
+                        </p>
+                    </div>
+                </div>
             </div>
         </section>
     </main>
 
-    <footer class="bg-gray-100 pt-16 pb-12 px-8 flex flex-col items-center border-t border-gray-200">
-        <img src="assets/rds-banner.webp" alt="RDS Koi and Bonsai Center banner" class="max-w-2xl w-full h-auto object-contain mb-12 shadow-sm">
-        <div class="text-center font-light text-gray-600 text-sm">
-            <p class="mb-2">Metro Manila, Philippines</p>
-            <p class="mb-4">Professional Custom Pond Construction & Maintenance</p>
-            <p class="mb-2">
-                <a href="mailto:rdskoiandbonsaicenter@gmail.com" class="text-rds-green underline underline-offset-4 break-all">rdskoiandbonsaicenter@gmail.com</a>
-            </p>
-            <p class="mb-8">
-                <a href="https://web.facebook.com/rdskoiandbonsai" class="text-rds-green underline underline-offset-4" target="_blank" rel="noopener noreferrer">Follow us on Facebook</a>
-            </p>
+    <footer class="bg-rds-forest text-rds-ivory pt-16 pb-10 px-6 md:px-16 lg:px-24 border-t border-rds-gold/30">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8 pb-8 border-b border-rds-gold/20">
+            <div class="flex items-center gap-4">
+                <img src="assets/rds-logo.webp" alt="RDS Logo" class="h-12 w-12 rounded-full object-cover border border-rds-gold/50 bg-white">
+                <div>
+                    <p class="font-serif text-lg tracking-wider text-white">RDS Koi and Bonsai Center</p>
+                    <p class="text-xs text-rds-gold uppercase tracking-widest">Metro Manila, Philippines</p>
+                </div>
+            </div>
+            <div class="flex flex-wrap justify-center gap-6 text-xs uppercase tracking-[0.16em]">
+                <a href="index.html" class="hover:text-rds-gold transition-colors">Home</a>
+                <a href="services.html" class="hover:text-rds-gold transition-colors">Services</a>
+                <a href="portfolio.html" class="hover:text-rds-gold transition-colors">Portfolio</a>
+                <a href="learn/index.html" class="hover:text-rds-gold transition-colors">Learn</a>
+                <a href="about.html" class="text-rds-gold">About</a>
+                <a href="contact.html" class="hover:text-rds-gold transition-colors">Contact</a>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-rds-ivory/65">
             <p>&copy; 2026 RDS Koi and Bonsai Center. All Rights Reserved.</p>
+            <div class="flex items-center gap-6">
+                <a href="mailto:rdskoiandbonsaicenter@gmail.com" class="text-rds-gold underline underline-offset-4">rdskoiandbonsaicenter@gmail.com</a>
+                <a href="https://web.facebook.com/rdskoiandbonsai" target="_blank" rel="noopener noreferrer" class="hover:text-rds-gold transition-colors">Facebook</a>
+            </div>
         </div>
     </footer>
 
-    <script src="js/site.js"></script>
+    <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="js/site.js" defer></script>
 </body>
 </html>

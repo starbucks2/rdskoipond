@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Educational resources on pond filtration, koi varieties, and landscape care from RDS Koi and Bonsai Center.">
+    <meta name="description" content="Educational resources on pond filtration, koi varieties, bonsai care, and pond design from RDS Koi and Bonsai Center.">
     <title>Learn | RDS Koi and Bonsai Center</title>
     <link rel="icon" href="../assets/rds-logo.webp" type="image/webp">
     <link rel="apple-touch-icon" href="../assets/rds-logo.webp">
@@ -12,52 +12,60 @@
     <meta property="og:title" content="Learn | RDS Koi and Bonsai Center">
     <meta property="og:description" content="Educational resources on pond filtration, koi varieties, and landscape care from RDS Koi and Bonsai Center.">
     <meta property="og:image" content="../assets/rds-banner.webp">
-    <link rel="stylesheet" href="../styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     colors: {
-                        'rds-bg': '#F9F8F6',
-                        'rds-green': '#2A431F',
-                        'rds-text': '#1A1A1A'
+                        'rds-forest': '#102A22',
+                        'rds-emerald': '#173D30',
+                        'rds-gold': '#C5A15B',
+                        'rds-ivory': '#F5F1E8',
+                        'rds-charcoal': '#151A18'
                     },
                     fontFamily: {
-                        'serif': ['"Playfair Display"', 'serif'],
+                        'serif': ['"Cormorant Garamond"', 'Georgia', 'serif'],
                         'sans': ['Inter', 'sans-serif']
                     }
                 }
             }
         }
     </script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css">
 </head>
-<body class="bg-rds-bg text-rds-text font-sans antialiased">
+<body class="bg-rds-ivory text-rds-charcoal font-sans antialiased">
 
     <a href="#main" class="skip-link">Skip to main content</a>
 
     <header>
-        <nav class="site-nav fixed w-full top-0 px-8 py-4 flex justify-between items-center z-50" aria-label="Main navigation">
-            <a href="../index.html" class="flex items-center gap-4">
-                <img src="../assets/rds-logo.webp" alt="RDS Logo" class="h-12 w-12 object-cover rounded-full border border-gray-300">
-                <span class="font-serif font-semibold text-lg tracking-wider">RDS KOI & BONSAI</span>
+        <nav class="site-nav site-nav--solid fixed w-full top-0 px-6 md:px-12 py-4 flex justify-between items-center z-50" aria-label="Main navigation">
+            <a href="../index.html" class="flex items-center gap-3.5 group">
+                <img src="../assets/rds-logo.webp" alt="RDS Logo" class="h-11 w-11 md:h-12 md:w-12 object-cover rounded-full border border-rds-gold/50 bg-white">
+                <div class="leading-tight">
+                    <span class="font-serif font-semibold text-base md:text-lg tracking-[0.14em] text-white block">RDS KOI &amp; BONSAI</span>
+                    <span class="text-[10px] tracking-[0.26em] uppercase text-rds-gold/90 hidden sm:block">Center · Est. 2018</span>
+                </div>
             </a>
-            <div class="hidden md:flex gap-12 text-sm tracking-widest uppercase">
-                <a href="../index.html">Home</a>
-                <a href="../services.html">Services</a>
-                <a href="../portfolio.html">Portfolio</a>
-                <a href="index.html" class="nav-link-active">Learn</a>
-                <a href="../about.html">About</a>
-                <a href="../contact.html">Contact</a>
+            <div class="hidden lg:flex items-center gap-9">
+                <a href="../index.html" class="nav-link-item">Home</a>
+                <a href="../services.html" class="nav-link-item">Services</a>
+                <a href="../portfolio.html" class="nav-link-item">Portfolio</a>
+                <a href="index.html" class="nav-link-item nav-link-active">Learn</a>
+                <a href="../about.html" class="nav-link-item">About</a>
+                <a href="../contact.html" class="nav-link-item">Contact</a>
+                <a href="../contact.html" class="ml-2 px-5 py-2.5 bg-rds-gold text-rds-forest text-xs font-semibold tracking-[0.18em] uppercase border border-rds-gold hover:bg-[#d4b26f] transition-all">Get a Quote</a>
             </div>
-            <button type="button" class="nav-toggle md:hidden" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+            <button type="button" class="nav-toggle lg:hidden" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
                 <span class="nav-toggle-bar"></span>
                 <span class="nav-toggle-bar"></span>
                 <span class="nav-toggle-bar"></span>
             </button>
         </nav>
-        <div id="mobile-nav" class="mobile-nav md:hidden" aria-hidden="true">
+        <div id="mobile-nav" class="mobile-nav lg:hidden" aria-hidden="true">
             <a href="../index.html">Home</a>
             <a href="../services.html">Services</a>
             <a href="../portfolio.html">Portfolio</a>
@@ -68,51 +76,200 @@
     </header>
 
     <main id="main">
-        <section class="page-hero px-8 md:px-24 max-w-7xl mx-auto text-center">
-            <span class="uppercase tracking-widest text-sm text-gray-500 mb-4 block">Educational Hub</span>
-            <h1 class="font-serif text-4xl md:text-5xl mb-6">Learn with RDS</h1>
-            <p class="font-light text-gray-600 max-w-2xl mx-auto leading-relaxed">
-                Practical guides on pond systems, koi varieties, and landscape care—from the team that builds and maintains these features every day.
-            </p>
+        <section class="page-hero-luxury px-6 md:px-16 lg:px-24 text-center">
+            <div class="max-w-4xl mx-auto">
+                <span class="text-xs uppercase tracking-[0.25em] text-rds-gold font-semibold block mb-4">Educational Hub</span>
+                <h1 class="font-serif text-4xl sm:text-6xl text-white mb-6">Learn with RDS</h1>
+                <div class="gold-hairline w-28 mx-auto mb-6"></div>
+                <p class="font-light text-rds-ivory/80 max-w-2xl mx-auto leading-relaxed">
+                    Practical guides on pond systems, koi varieties, bonsai care, and landscape design—from the team that builds and maintains these features every day.
+                </p>
+            </div>
         </section>
 
-        <nav class="learn-subnav px-8 md:px-24 max-w-7xl mx-auto" aria-label="Learn topics">
+        <nav class="learn-subnav py-8 px-6 md:px-16 max-w-7xl mx-auto border-b border-rds-forest/10" aria-label="Learn topics">
             <a href="index.html" class="learn-subnav__link is-active">Overview</a>
-            <a href="filtration.html" class="learn-subnav__link">Filtration</a>
+            <a href="filtration.html" class="learn-subnav__link">Filtration &amp; Pond Care</a>
             <a href="koi.html" class="learn-subnav__link">Koi Varieties</a>
         </nav>
 
-        <section class="pb-24 px-8 md:px-24 max-w-7xl mx-auto">
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <a href="filtration.html" class="learn-topic-card p-10 bg-white border border-gray-100 hover:border-rds-green transition-colors group">
-                    <span class="uppercase tracking-widest text-xs text-gray-500 mb-3 block">Systems</span>
-                    <h2 class="font-serif text-2xl mb-3 group-hover:text-rds-green">Filtration & Pond Care</h2>
-                    <p class="font-light text-gray-600 leading-relaxed">Why biological filtration matters, plus essentials on water quality, feeding, and landscape integration.</p>
-                </a>
-                <a href="koi.html" class="learn-topic-card p-10 bg-white border border-gray-100 hover:border-rds-green transition-colors group">
-                    <span class="uppercase tracking-widest text-xs text-gray-500 mb-3 block">Nishikigoi</span>
-                    <h2 class="font-serif text-2xl mb-3 group-hover:text-rds-green">Koi Varieties</h2>
-                    <p class="font-light text-gray-600 leading-relaxed">An introduction to popular koi types—from Kohaku and Showa to Hikari-muji and beyond.</p>
-                </a>
+        <section class="py-16 px-6 md:px-16 lg:px-24 max-w-7xl mx-auto">
+            <div class="mb-12 reveal-up">
+                <span class="text-xs uppercase tracking-[0.25em] text-rds-emerald font-semibold block mb-2">Knowledge Base</span>
+                <h2 class="font-serif text-4xl text-rds-forest">Learn Koi &amp; Pond Craft</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16 reveal-group">
+                <!-- Topic 1: Koi Fish Care -->
+                <article class="service-card reveal-item flex flex-col overflow-hidden">
+                    <div class="h-52 overflow-hidden bg-[#eef3f5] flex items-center justify-center">
+                        <img src="../assets/koi/kohaku.webp" alt="Kohaku Nishikigoi koi variety" class="service-card__img h-full w-auto object-contain py-3" loading="lazy">
+                    </div>
+                    <div class="p-7 flex-1 flex flex-col">
+                        <span class="text-[11px] uppercase tracking-[0.2em] text-rds-gold font-semibold mb-2">Nishikigoi</span>
+                        <h3 class="font-serif text-2xl text-rds-forest mb-2.5">Koi Fish Care</h3>
+                        <p class="text-sm text-rds-charcoal/75 font-light leading-relaxed mb-5 flex-1">
+                            Explore classic koi varieties like Kohaku, Sanke, and Showa alongside feeding and seasonal care practices for healthy longevity.
+                        </p>
+                        <a href="koi.html" class="inline-flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-rds-forest font-semibold hover:text-rds-gold transition-colors">
+                            <span>Read More</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Topic 2: Understanding Biological Filtration -->
+                <article class="service-card reveal-item flex flex-col overflow-hidden">
+                    <div class="h-52 overflow-hidden bg-[#0c1f19] flex items-center justify-center">
+                        <img src="../assets/filtration-system-components.webp" alt="Multi-stage biological filtration system diagram" class="service-card__img w-full h-full object-contain p-3" loading="lazy">
+                    </div>
+                    <div class="p-7 flex-1 flex flex-col">
+                        <span class="text-[11px] uppercase tracking-[0.2em] text-rds-gold font-semibold mb-2">Systems</span>
+                        <h3 class="font-serif text-2xl text-rds-forest mb-2.5">Understanding Biological Filtration</h3>
+                        <p class="text-sm text-rds-charcoal/75 font-light leading-relaxed mb-5 flex-1">
+                            Learn why dedicated mechanical and biological chambers are the non-negotiable lifeblood of every thriving koi pond.
+                        </p>
+                        <a href="filtration.html" class="inline-flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-rds-forest font-semibold hover:text-rds-gold transition-colors">
+                            <span>Read More</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Topic 3: Proper Pond Maintenance -->
+                <article class="service-card reveal-item flex flex-col overflow-hidden">
+                    <div class="h-52 overflow-hidden bg-rds-forest">
+                        <img src="../assets/projects/batangas-lakelands/batangas-lakelands-2.webp" alt="Well-maintained outdoor pond with clear water and waterfall" class="service-card__img w-full h-full object-cover" loading="lazy">
+                    </div>
+                    <div class="p-7 flex-1 flex flex-col">
+                        <span class="text-[11px] uppercase tracking-[0.2em] text-rds-gold font-semibold mb-2">Upkeep</span>
+                        <h3 class="font-serif text-2xl text-rds-forest mb-2.5">Proper Pond Maintenance</h3>
+                        <p class="text-sm text-rds-charcoal/75 font-light leading-relaxed mb-5 flex-1">
+                            Practical routines for filter media rinsing, debris removal, pump inspection, and keeping your pond ecosystem balanced year-round.
+                        </p>
+                        <a href="filtration.html#maintenance" class="inline-flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-rds-forest font-semibold hover:text-rds-gold transition-colors">
+                            <span>Read More</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Topic 4: Water Quality Management -->
+                <article class="service-card reveal-item flex flex-col overflow-hidden">
+                    <div class="h-52 overflow-hidden bg-rds-forest">
+                        <img src="../assets/projects/luxury-residences/luxury-residences-6.webp" alt="Clear residential koi pond circulation system" class="service-card__img w-full h-full object-cover" loading="lazy">
+                    </div>
+                    <div class="p-7 flex-1 flex flex-col">
+                        <span class="text-[11px] uppercase tracking-[0.2em] text-rds-gold font-semibold mb-2">Aquaculture</span>
+                        <h3 class="font-serif text-2xl text-rds-forest mb-2.5">Water Quality Management</h3>
+                        <p class="text-sm text-rds-charcoal/75 font-light leading-relaxed mb-5 flex-1">
+                            Monitoring ammonia, nitrite, pH stability, and dissolved oxygen levels so your koi remain active, vibrant, and stress-free.
+                        </p>
+                        <a href="filtration.html#water-quality" class="inline-flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-rds-forest font-semibold hover:text-rds-gold transition-colors">
+                            <span>Read More</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Topic 5: Bonsai Care and Maintenance -->
+                <article class="service-card reveal-item flex flex-col overflow-hidden">
+                    <div class="h-52 overflow-hidden bg-rds-forest">
+                        <img src="../assets/projects/hundred-islands/hundred-islands-2.webp" alt="Sculpted bonsai specimens integrated into stonework garden" class="service-card__img w-full h-full object-cover" loading="lazy">
+                    </div>
+                    <div class="p-7 flex-1 flex flex-col">
+                        <span class="text-[11px] uppercase tracking-[0.2em] text-rds-gold font-semibold mb-2">Botanical</span>
+                        <h3 class="font-serif text-2xl text-rds-forest mb-2.5">Bonsai Care &amp; Maintenance</h3>
+                        <p class="text-sm text-rds-charcoal/75 font-light leading-relaxed mb-5 flex-1">
+                            Selecting climate-adapted bonsai species, balancing sunlight and watering, and placing bonsai as focal points beside water features.
+                        </p>
+                        <a href="#bonsai-care" class="inline-flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-rds-forest font-semibold hover:text-rds-gold transition-colors">
+                            <span>Read More</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Topic 6: Pond Design and Construction Tips -->
+                <article class="service-card reveal-item flex flex-col overflow-hidden">
+                    <div class="h-52 overflow-hidden bg-rds-forest">
+                        <img src="../assets/projects/luxury-residences/luxury-residences-8.webp" alt="Aerial view of custom koi pond architecture and filtration layout" class="service-card__img w-full h-full object-cover" loading="lazy">
+                    </div>
+                    <div class="p-7 flex-1 flex flex-col">
+                        <span class="text-[11px] uppercase tracking-[0.2em] text-rds-gold font-semibold mb-2">Architecture</span>
+                        <h3 class="font-serif text-2xl text-rds-forest mb-2.5">Pond Design &amp; Construction Tips</h3>
+                        <p class="text-sm text-rds-charcoal/75 font-light leading-relaxed mb-5 flex-1">
+                            Essential planning considerations before breaking ground: proper pond depth, bottom drains, shade balance, and filtration sizing.
+                        </p>
+                        <a href="#pond-design-tips" class="inline-flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-rds-forest font-semibold hover:text-rds-gold transition-colors">
+                            <span>Read More</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Additional Guides: Bonsai Care & Pond Design Tips -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+                <article id="bonsai-care" class="bg-white p-10 border border-rds-forest/10 scroll-mt-28 reveal-up">
+                    <span class="uppercase tracking-[0.2em] text-xs text-rds-gold font-semibold mb-3 block">Botanical</span>
+                    <h2 class="font-serif text-3xl text-rds-forest mb-4">Bonsai Care &amp; Maintenance</h2>
+                    <p class="font-light text-sm text-rds-charcoal/80 leading-relaxed mb-5">
+                        Thoughtful planting and hardscape choices elevate every water feature. RDS integrates bonsai specimens as living focal points beside ponds and stone terraces.
+                    </p>
+                    <ul class="font-light text-sm text-rds-charcoal/75 space-y-2.5 list-disc list-inside">
+                        <li>Select species suited to the local Philippine climate and outdoor sunlight exposure.</li>
+                        <li>Maintain balanced watering and well-draining soil substrates during tropical dry and wet seasons.</li>
+                        <li>Position bonsai pedestals where air circulation, shade balance, and open pond views harmonize.</li>
+                    </ul>
+                </article>
+
+                <article id="pond-design-tips" class="bg-white p-10 border border-rds-forest/10 scroll-mt-28 reveal-up">
+                    <span class="uppercase tracking-[0.2em] text-xs text-rds-gold font-semibold mb-3 block">Architecture</span>
+                    <h2 class="font-serif text-3xl text-rds-forest mb-4">Pond Design &amp; Construction Tips</h2>
+                    <p class="font-light text-sm text-rds-charcoal/80 leading-relaxed mb-5">
+                        Many architectural concepts prioritize surface appearance over aquatic biology. Successful koi ponds begin with structural fundamentals before finishing stone is laid.
+                    </p>
+                    <ul class="font-light text-sm text-rds-charcoal/75 space-y-2.5 list-disc list-inside">
+                        <li>Plan adequate pond depth so water temperature stays stable and koi can swim comfortably.</li>
+                        <li>Allocate dedicated space for multi-stage biological and mechanical filtration chambers from day one.</li>
+                        <li>Design circulation returns and skimmers to avoid dead zones while framing calm surface viewing areas.</li>
+                    </ul>
+                </article>
             </div>
         </section>
     </main>
 
-    <footer class="bg-gray-100 pt-16 pb-12 px-8 flex flex-col items-center border-t border-gray-200">
-        <img src="../assets/rds-banner.webp" alt="RDS Koi and Bonsai Center banner" class="max-w-2xl w-full h-auto object-contain mb-12 shadow-sm">
-        <div class="text-center font-light text-gray-600 text-sm">
-            <p class="mb-2">Metro Manila, Philippines</p>
-            <p class="mb-4">Professional Custom Pond Construction & Maintenance</p>
-            <p class="mb-2">
-                <a href="mailto:rdskoiandbonsaicenter@gmail.com" class="text-rds-green underline underline-offset-4 break-all">rdskoiandbonsaicenter@gmail.com</a>
-            </p>
-            <p class="mb-8">
-                <a href="https://web.facebook.com/rdskoiandbonsai" class="text-rds-green underline underline-offset-4" target="_blank" rel="noopener noreferrer">Follow us on Facebook</a>
-            </p>
+    <footer class="bg-rds-forest text-rds-ivory pt-16 pb-10 px-6 md:px-16 lg:px-24 border-t border-rds-gold/30">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8 pb-8 border-b border-rds-gold/20">
+            <div class="flex items-center gap-4">
+                <img src="../assets/rds-logo.webp" alt="RDS Logo" class="h-12 w-12 rounded-full object-cover border border-rds-gold/50 bg-white">
+                <div>
+                    <p class="font-serif text-lg tracking-wider text-white">RDS Koi and Bonsai Center</p>
+                    <p class="text-xs text-rds-gold uppercase tracking-widest">Metro Manila, Philippines</p>
+                </div>
+            </div>
+            <div class="flex flex-wrap justify-center gap-6 text-xs uppercase tracking-[0.16em]">
+                <a href="../index.html" class="hover:text-rds-gold transition-colors">Home</a>
+                <a href="../services.html" class="hover:text-rds-gold transition-colors">Services</a>
+                <a href="../portfolio.html" class="hover:text-rds-gold transition-colors">Portfolio</a>
+                <a href="index.html" class="text-rds-gold">Learn</a>
+                <a href="../about.html" class="hover:text-rds-gold transition-colors">About</a>
+                <a href="../contact.html" class="hover:text-rds-gold transition-colors">Contact</a>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-rds-ivory/65">
             <p>&copy; 2026 RDS Koi and Bonsai Center. All Rights Reserved.</p>
+            <div class="flex items-center gap-6">
+                <a href="mailto:rdskoiandbonsaicenter@gmail.com" class="text-rds-gold underline underline-offset-4">rdskoiandbonsaicenter@gmail.com</a>
+                <a href="https://web.facebook.com/rdskoiandbonsai" target="_blank" rel="noopener noreferrer" class="hover:text-rds-gold transition-colors">Facebook</a>
+            </div>
         </div>
     </footer>
 
-    <script src="../js/site.js"></script>
+    <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="../js/site.js" defer></script>
 </body>
 </html>

@@ -3,155 +3,453 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="RDS Koi and Bonsai Center — premium pond construction, filtration systems, and landscaping in the Philippines.">
+    <meta name="description" content="RDS Koi and Bonsai Center — Metro Manila-based custom koi pond construction, biological filtration systems, aquaculture, bonsai, and landscape architecture across the Philippines.">
+    <meta name="keywords" content="RDS Koi and Bonsai Center, koi pond construction Philippines, biological filtration systems, bonsai landscaping Metro Manila, custom water features">
     <title>RDS Koi and Bonsai Center | Home</title>
     <link rel="icon" href="assets/rds-logo.webp" type="image/webp">
     <link rel="apple-touch-icon" href="assets/rds-logo.webp">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="RDS Koi and Bonsai Center">
-    <meta property="og:title" content="RDS Koi and Bonsai Center">
-    <meta property="og:description" content="RDS Koi and Bonsai Center — premium pond construction, filtration systems, and landscaping in the Philippines.">
+    <meta property="og:title" content="RDS Koi and Bonsai Center — Crafting Living Waters">
+    <meta property="og:description" content="Specializing in premium koi ponds, bespoke water features, biological filtration systems, and exceptional landscape design across the Philippines.">
     <meta property="og:image" content="assets/rds-banner.webp">
     <link rel="preload" as="image" href="assets/main-image.webp">
-    <link rel="stylesheet" href="styles.css">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     colors: {
-                        'rds-bg': '#F9F8F6',
-                        'rds-green': '#2A431F',
-                        'rds-green-light': '#E8EFE4',
-                        'rds-green-nav': '#D4E4CC',
-                        'rds-text': '#1A1A1A'
+                        'rds-forest': '#102A22',
+                        'rds-emerald': '#173D30',
+                        'rds-gold': '#C5A15B',
+                        'rds-ivory': '#F5F1E8',
+                        'rds-charcoal': '#151A18'
                     },
                     fontFamily: {
-                        'serif': ['"Playfair Display"', 'serif'],
+                        'serif': ['"Cormorant Garamond"', 'Georgia', 'serif'],
                         'sans': ['Inter', 'sans-serif']
                     }
                 }
             }
         }
     </script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Three.js Import Map -->
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+        }
+    }
+    </script>
 </head>
-<body class="bg-rds-bg text-rds-text font-sans antialiased">
+<body class="bg-rds-ivory text-rds-charcoal font-sans antialiased selection:bg-rds-gold selection:text-rds-forest">
 
     <a href="#main" class="skip-link">Skip to main content</a>
 
+    <!-- Navigation Bar -->
     <header>
-        <nav class="site-nav fixed w-full top-0 px-8 py-4 flex justify-between items-center z-50" aria-label="Main navigation">
-            <a href="index.html" class="flex items-center gap-4">
-                <img src="assets/rds-logo.webp" alt="RDS Logo" class="h-12 w-12 object-cover rounded-full border border-gray-300">
-                <span class="font-serif font-semibold text-lg tracking-wider">RDS KOI & BONSAI</span>
+        <nav class="site-nav site-nav--transparent fixed w-full top-0 px-6 md:px-12 py-4 flex justify-between items-center z-50" aria-label="Main navigation">
+            <a href="index.html" class="flex items-center gap-3.5 group">
+                <img src="assets/rds-logo.webp" alt="RDS Koi and Bonsai Center Logo" class="h-11 w-11 md:h-12 md:w-12 object-cover rounded-full border border-rds-gold/50 bg-white transition-transform duration-300 group-hover:scale-105">
+                <div class="leading-tight">
+                    <span class="font-serif font-semibold text-base md:text-lg tracking-[0.14em] text-white block">RDS KOI &amp; BONSAI</span>
+                    <span class="text-[10px] tracking-[0.26em] uppercase text-rds-gold/90 hidden sm:block">Center · Est. 2018</span>
+                </div>
             </a>
-            <div class="hidden md:flex gap-12 text-sm tracking-widest uppercase">
-                <a href="index.html" class="nav-link-active">Home</a>
-                <a href="services.html">Services</a>
-                <a href="portfolio.html">Portfolio</a>
-                <a href="learn/index.html">Learn</a>
-                <a href="about.html">About</a>
-                <a href="contact.html">Contact</a>
+
+            <div class="hidden lg:flex items-center gap-9">
+                <a href="index.html" class="nav-link-item nav-link-active">Home</a>
+                <a href="services.html" class="nav-link-item">Services</a>
+                <a href="portfolio.html" class="nav-link-item">Portfolio</a>
+                <a href="learn/index.html" class="nav-link-item">Learn</a>
+                <a href="about.html" class="nav-link-item">About</a>
+                <a href="contact.html" class="nav-link-item">Contact</a>
+                <a href="contact.html" class="ml-2 px-5 py-2.5 bg-rds-gold text-rds-forest text-xs font-semibold tracking-[0.18em] uppercase border border-rds-gold hover:bg-[#d4b26f] transition-all">Get a Quote</a>
             </div>
-            <button type="button" class="nav-toggle md:hidden" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+
+            <button type="button" class="nav-toggle lg:hidden" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
                 <span class="nav-toggle-bar"></span>
                 <span class="nav-toggle-bar"></span>
                 <span class="nav-toggle-bar"></span>
             </button>
         </nav>
-        <div id="mobile-nav" class="mobile-nav md:hidden" aria-hidden="true">
+
+        <div id="mobile-nav" class="mobile-nav lg:hidden" aria-hidden="true">
             <a href="index.html" class="nav-link-active">Home</a>
             <a href="services.html">Services</a>
             <a href="portfolio.html">Portfolio</a>
             <a href="learn/index.html">Learn</a>
             <a href="about.html">About</a>
             <a href="contact.html">Contact</a>
+            <a href="contact.html" class="mt-4 btn-gold">Get a Quote</a>
         </div>
     </header>
 
     <main id="main">
-        <section class="hero hero--image min-h-screen flex items-center pt-24 px-8 md:px-24">
-            <div class="hero__overlay" aria-hidden="true"></div>
-            <div class="hero__content relative z-10 max-w-2xl">
-                <p class="uppercase tracking-widest text-sm text-rds-green mb-4">Est. 2018 · Metro Manila</p>
-                <h1 class="font-serif text-5xl md:text-7xl leading-tight mb-6">
-                    Graceful Landscapes.<br>
-                    <span class="italic text-gray-600">Steadfast Quality.</span>
+
+        <!-- 1. HERO SECTION — PLACE CAROUSEL + LIVE 3D KOI POND -->
+        <section id="hero" class="hero-stage min-h-screen flex items-center pt-28 pb-28 px-6 md:px-16 lg:px-24">
+            <!-- Carousel Backdrop Layer -->
+            <div id="hero-carousel" class="hero-carousel-layer">
+                <!-- Slide 0: Real Place Background (Batangas Lakelands) -->
+                <div class="hero-slide hero-slide--photo is-active"
+                     data-slide-type="photo"
+                     data-caption="Batangas Lakelands · Balete, Batangas"
+                     style="background-image: url('assets/main-image.webp');"
+                     aria-hidden="false"></div>
+
+                <!-- Slide 1: Live Interactive 3D Koi Pond -->
+                <div class="hero-slide"
+                     data-slide-type="3d"
+                     data-caption="Interactive 3D Koi Pond · Live WebGL Experience"
+                     aria-hidden="true">
+                    <div class="hero-fallback-bg" aria-hidden="true"></div>
+                    <div id="hero-pond-canvas" class="pond-canvas-wrap"></div>
+                </div>
+
+                <!-- Slide 2: Real Place Background (Luxury Private Residence) -->
+                <div class="hero-slide hero-slide--photo"
+                     data-slide-type="photo"
+                     data-caption="Luxury Private Residence · Custom Koi Pavilion"
+                     style="background-image: url('assets/projects/luxury-residences/luxury-residences-1.webp');"
+                     aria-hidden="true"></div>
+
+                <!-- Slide 3: Real Place Background (Hundred Islands National Park) -->
+                <div class="hero-slide hero-slide--photo"
+                     data-slide-type="photo"
+                     data-caption="Hundred Islands National Park · Alaminos City"
+                     style="background-image: url('assets/projects/hundred-islands/hundred-islands-1.webp');"
+                     aria-hidden="true"></div>
+            </div>
+
+            <div class="hero-vignette" aria-hidden="true"></div>
+
+            <div class="relative z-10 max-w-3xl pointer-events-none">
+                <div class="hero-animate inline-flex items-center gap-3 px-4 py-1.5 rounded-full glass-dark text-rds-gold text-xs tracking-[0.22em] uppercase mb-7 pointer-events-auto">
+                    <span class="w-1.5 h-1.5 rounded-full bg-rds-gold"></span>
+                    Est. 2018 · Metro Manila, Philippines
+                </div>
+
+                <h1 class="hero-animate font-serif font-medium text-5xl sm:text-6xl lg:text-[4.75rem] text-white leading-[1.05] tracking-tight mb-7">
+                    Crafting Living Waters.<br>
+                    <span class="italic text-rds-gold font-normal">Creating Timeless Beauty.</span>
                 </h1>
-                <p class="text-lg md:text-xl font-light mb-10 max-w-lg leading-relaxed text-gray-800">
-                    Specializing in premium aquaculture, biological filtration systems, and bespoke water features for high-end properties.
+
+                <p class="hero-animate text-base sm:text-lg text-rds-ivory/90 font-light max-w-xl leading-relaxed mb-10">
+                    Specializing in premium koi ponds, bespoke water features, biological filtration systems, and exceptional landscape design.
                 </p>
-                <div class="flex flex-col sm:flex-row gap-4">
-                    <a href="portfolio.html" class="bg-rds-green text-white px-8 py-4 uppercase tracking-widest text-sm text-center hover:bg-opacity-90 transition-all">View Our Work</a>
-                    <a href="learn/filtration.html" class="border border-rds-green text-rds-green px-8 py-4 uppercase tracking-widest text-sm text-center hover:bg-rds-green hover:text-white transition-all">Why Filtration Matters</a>
+
+                <div class="hero-animate flex flex-col sm:flex-row gap-4 pointer-events-auto">
+                    <a href="portfolio.html" class="btn-gold">
+                        <span>Explore Our Projects</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                    <a href="services.html" class="btn-outline-ivory">
+                        <span>Discover Our Services</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Interactive 3D Pond Hint (shown on 3D slide) -->
+            <div id="hero-pond-hint" class="hidden md:flex items-center gap-3 absolute top-28 right-12 z-10 px-4 py-2 rounded-full glass-dark text-rds-ivory/85 text-xs tracking-wider pointer-events-none opacity-0 transition-opacity duration-500">
+                <i data-lucide="waves" class="w-4 h-4 text-rds-gold"></i>
+                <span>Click water to ripple · Move cursor to pan</span>
+            </div>
+
+            <!-- Hero Carousel Switcher Bar (Place Backgrounds <-> Live 3D Koi Pond) -->
+            <div class="absolute bottom-6 left-6 right-6 md:left-16 md:right-16 lg:left-24 lg:right-24 z-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                <div class="flex items-center gap-2 flex-wrap p-1.5 rounded-full glass-dark max-w-full overflow-x-auto" role="group" aria-label="Hero backdrop carousel">
+                    <button type="button" class="hero-slide-pill is-active" data-hero-slide="0" aria-pressed="true">
+                        <i data-lucide="image" class="w-3.5 h-3.5"></i>
+                        <span>Place View</span>
+                    </button>
+                    <button type="button" class="hero-slide-pill" data-hero-slide="1" aria-pressed="false">
+                        <i data-lucide="fish" class="w-3.5 h-3.5"></i>
+                        <span>Live 3D Koi Pond</span>
+                    </button>
+                    <button type="button" class="hero-slide-pill" data-hero-slide="2" aria-pressed="false">
+                        <span>Private Estate</span>
+                    </button>
+                    <button type="button" class="hero-slide-pill" data-hero-slide="3" aria-pressed="false">
+                        <span>Hundred Islands</span>
+                    </button>
+                </div>
+
+                <div class="flex items-center gap-3 self-end sm:self-auto">
+                    <span id="hero-slide-caption" class="hidden xl:inline-block px-3.5 py-1.5 rounded-full glass-dark text-[11px] tracking-[0.14em] uppercase text-rds-ivory/80">
+                        Batangas Lakelands · Balete, Batangas
+                    </span>
+                    <button type="button" id="hero-prev-slide" class="hero-arrow-btn" aria-label="Previous hero background">
+                        <i data-lucide="chevron-left" class="w-4 h-4"></i>
+                    </button>
+                    <button type="button" id="hero-next-slide" class="hero-arrow-btn" aria-label="Next hero background">
+                        <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                    </button>
                 </div>
             </div>
         </section>
 
-        <section class="expertise-section py-16 px-8">
-            <div class="max-w-5xl mx-auto text-center">
-                <h2 class="font-serif text-3xl mb-4 text-rds-green">Established Expertise</h2>
-                <p class="font-light tracking-wide max-w-2xl mx-auto text-gray-600 mb-12">
-                    Registered since 2018, RDS combines aquaculture mastery with custom landscaping for clients across Metro Manila and beyond.
+        <!-- 2. ESTABLISHED EXPERTISE (CONCISE HOMEPAGE INTRO) -->
+        <section class="py-20 lg:py-24 px-6 md:px-16 lg:px-24 bg-rds-ivory">
+            <div class="max-w-5xl mx-auto text-center reveal-up">
+                <span class="text-xs uppercase tracking-[0.25em] text-rds-emerald font-semibold block mb-3">Established Expertise</span>
+                <h2 class="font-serif text-4xl sm:text-5xl text-rds-forest mb-5">Rooted in Proper Aquaculture</h2>
+                <div class="gold-hairline w-24 mx-auto mb-6"></div>
+                <p class="font-light text-rds-charcoal/80 max-w-2xl mx-auto leading-relaxed mb-12">
+                    Registered since 2018 in Metro Manila, RDS Koi and Bonsai Center unites custom pond construction, biological filtration, and landscape design for clients across the Philippines.
                 </p>
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 text-center max-w-xl mx-auto">
+
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-8 py-8 border-y border-rds-forest/15 max-w-3xl mx-auto mb-10">
                     <div>
-                        <p class="font-serif text-4xl mb-2 text-rds-green">2018</p>
-                        <p class="text-sm uppercase tracking-widest text-gray-500">Established</p>
+                        <p class="font-serif text-3xl sm:text-4xl text-rds-forest font-semibold" data-counter-target="2016" data-counter-start="2000">2016</p>
+                        <p class="text-[11px] uppercase tracking-[0.18em] text-rds-charcoal/60 mt-1">Founded</p>
                     </div>
                     <div>
-                        <p class="font-serif text-4xl mb-2 text-rds-green">PH-Wide</p>
-                        <p class="text-sm uppercase tracking-widest text-gray-500">Project Reach</p>
+                        <p class="font-serif text-3xl sm:text-4xl text-rds-forest font-semibold" data-counter-target="2018" data-counter-start="2000">2018</p>
+                        <p class="text-[11px] uppercase tracking-[0.18em] text-rds-charcoal/60 mt-1">Registered</p>
+                    </div>
+                    <div>
+                        <p class="font-serif text-3xl sm:text-4xl text-rds-forest font-semibold" data-counter-target="6" data-counter-start="0">6</p>
+                        <p class="text-[11px] uppercase tracking-[0.18em] text-rds-charcoal/60 mt-1">Core Services</p>
+                    </div>
+                    <div>
+                        <p class="font-serif text-3xl sm:text-4xl text-rds-forest font-semibold">PH-Wide</p>
+                        <p class="text-[11px] uppercase tracking-[0.18em] text-rds-charcoal/60 mt-1">Project Reach</p>
+                    </div>
+                </div>
+
+                <a href="about.html" class="btn-forest">
+                    <span>About RDS &amp; Our Standard</span>
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- 3. INTERACTIVE 3D KOI POND SHOWCASE -->
+        <section id="showcase-3d" class="py-24 lg:py-28 px-6 md:px-16 lg:px-24 bg-rds-forest text-rds-ivory relative overflow-hidden bg-japanese-lattice">
+            <div class="max-w-7xl mx-auto relative z-10">
+                <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 reveal-up">
+                    <div class="max-w-2xl">
+                        <span class="text-xs uppercase tracking-[0.25em] text-rds-gold font-semibold block mb-3">Interactive 3D Experience</span>
+                        <h2 class="font-serif text-4xl sm:text-5xl text-white leading-tight">
+                            Experience the Beauty of <span class="italic text-rds-gold">Living Waters.</span>
+                        </h2>
+                    </div>
+                    <p class="text-sm text-rds-ivory/75 font-light max-w-md leading-relaxed">
+                        Drag or swipe to orbit around the pond, pinch or scroll to zoom, and tap anywhere on the water surface to create ripples that draw the koi near.
+                    </p>
+                </div>
+
+                <!-- 3D Pond Interactive Viewport -->
+                <div class="showcase-stage h-[420px] sm:h-[500px] lg:h-[560px] w-full rounded-sm">
+                    <div class="hero-fallback-bg" aria-hidden="true"></div>
+                    <div id="showcase-pond-canvas" class="pond-canvas-wrap"></div>
+
+                    <!-- Top-left Controls: Day/Night Toggle -->
+                    <div class="absolute top-4 left-4 z-10 flex items-center gap-1 p-1 rounded-full glass-dark">
+                        <button type="button" id="pond-day-btn" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs uppercase tracking-wider font-medium bg-[#C5A15B] text-[#102A22] transition-colors">
+                            <i data-lucide="sun" class="w-3.5 h-3.5"></i>
+                            <span>Daylight</span>
+                        </button>
+                        <button type="button" id="pond-night-btn" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs uppercase tracking-wider font-medium text-[#F5F1E8] hover:text-rds-gold transition-colors">
+                            <i data-lucide="moon" class="w-3.5 h-3.5"></i>
+                            <span>Lantern Night</span>
+                        </button>
+                    </div>
+
+                    <!-- Top-right Action Buttons -->
+                    <div class="absolute top-4 right-4 z-10 flex items-center gap-2">
+                        <button type="button" id="pond-ripple-btn" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full glass-dark text-xs uppercase tracking-wider text-rds-ivory hover:text-rds-gold transition-colors">
+                            <i data-lucide="waves" class="w-3.5 h-3.5 text-rds-gold"></i>
+                            <span>Ripple Water</span>
+                        </button>
+                        <button type="button" id="pond-reset-btn" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full glass-dark text-xs uppercase tracking-wider text-rds-ivory hover:text-rds-gold transition-colors" aria-label="Reset 3D camera">
+                            <i data-lucide="rotate-ccw" class="w-3.5 h-3.5 text-rds-gold"></i>
+                            <span class="hidden sm:inline">Reset View</span>
+                        </button>
+                    </div>
+
+                    <!-- Bottom Variety Bar -->
+                    <div class="absolute bottom-4 left-4 right-4 z-10 flex flex-wrap items-center justify-between gap-3 pointer-events-none">
+                        <div class="flex flex-wrap items-center gap-2 px-4 py-2 rounded-full glass-dark text-[11px] tracking-wider text-rds-ivory/85">
+                            <span class="text-rds-gold uppercase tracking-widest font-semibold mr-1">Varieties:</span>
+                            <span>Kohaku</span>
+                            <span class="text-rds-gold">·</span>
+                            <span>Taisho Sanke</span>
+                            <span class="text-rds-gold">·</span>
+                            <span>Showa</span>
+                            <span class="text-rds-gold">·</span>
+                            <span>Tancho</span>
+                            <span class="text-rds-gold">·</span>
+                            <span>Yamabuki Ogon</span>
+                        </div>
+                        <div class="hidden sm:flex items-center gap-2 px-4 py-2 rounded-full glass-dark text-[11px] tracking-wider text-rds-ivory/75">
+                            <i data-lucide="move-3d" class="w-3.5 h-3.5 text-rds-gold"></i>
+                            <span>Drag to Orbit · Scroll to Zoom</span>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section class="what-we-do py-24 px-8 md:px-24 text-white">
-            <div class="what-we-do__overlay" aria-hidden="true"></div>
-            <div class="relative z-10 max-w-7xl mx-auto">
-                <div class="text-center mb-16">
-                    <span class="uppercase tracking-widest text-sm opacity-80 mb-4 block">Explore</span>
-                    <h2 class="font-serif text-4xl">What We Do</h2>
+        <!-- 4. WHAT WE DO — DIRECTORY TO DEDICATED PAGES -->
+        <section class="py-24 lg:py-28 px-6 md:px-16 lg:px-24 bg-rds-emerald text-rds-ivory border-t border-rds-gold/20">
+            <div class="max-w-7xl mx-auto">
+                <div class="text-center max-w-2xl mx-auto mb-14 reveal-up">
+                    <span class="text-xs uppercase tracking-[0.25em] text-rds-gold font-semibold block mb-3">Explore RDS</span>
+                    <h2 class="font-serif text-4xl sm:text-5xl text-white mb-4">What We Do</h2>
+                    <div class="gold-hairline w-28 mx-auto"></div>
                 </div>
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-                    <a href="services.html" class="what-we-do__card p-8 group">
-                        <h3 class="font-serif text-xl mb-3">Services</h3>
-                        <p class="font-light leading-relaxed opacity-90">Pond construction, pools, playgrounds, filtration, maintenance, and landscaping.</p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-7 reveal-group">
+                    <a href="services.html" class="reveal-item group p-8 bg-rds-forest/75 border border-rds-gold/25 hover:border-rds-gold transition-all flex flex-col">
+                        <div class="w-11 h-11 rounded-full bg-rds-emerald border border-rds-gold/40 flex items-center justify-center text-rds-gold mb-6">
+                            <i data-lucide="layers" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl text-white mb-3 group-hover:text-rds-gold transition-colors">Services</h3>
+                        <p class="text-sm text-rds-ivory/75 font-light leading-relaxed mb-6 flex-1">
+                            Custom koi ponds, biological filtration, maintenance, swimming pools, playgrounds, and bonsai landscaping.
+                        </p>
+                        <span class="inline-flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-rds-gold">
+                            <span>View Services</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </span>
                     </a>
-                    <a href="portfolio.html" class="what-we-do__card p-8 group">
-                        <h3 class="font-serif text-xl mb-3">Portfolio</h3>
-                        <p class="font-light leading-relaxed opacity-90">Browse featured projects including Hundred Islands National Park.</p>
+
+                    <a href="portfolio.html" class="reveal-item group p-8 bg-rds-forest/75 border border-rds-gold/25 hover:border-rds-gold transition-all flex flex-col">
+                        <div class="w-11 h-11 rounded-full bg-rds-emerald border border-rds-gold/40 flex items-center justify-center text-rds-gold mb-6">
+                            <i data-lucide="images" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl text-white mb-3 group-hover:text-rds-gold transition-colors">Portfolio</h3>
+                        <p class="text-sm text-rds-ivory/75 font-light leading-relaxed mb-6 flex-1">
+                            Browse completed projects including Hundred Islands National Park, Batangas Lakelands, and private estates.
+                        </p>
+                        <span class="inline-flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-rds-gold">
+                            <span>View Portfolio</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </span>
                     </a>
-                    <a href="learn/index.html" class="what-we-do__card p-8 group">
-                        <h3 class="font-serif text-xl mb-3">Learn</h3>
-                        <p class="font-light leading-relaxed opacity-90">Educational resources on filtration, koi care, and bonsai.</p>
+
+                    <a href="learn/index.html" class="reveal-item group p-8 bg-rds-forest/75 border border-rds-gold/25 hover:border-rds-gold transition-all flex flex-col">
+                        <div class="w-11 h-11 rounded-full bg-rds-emerald border border-rds-gold/40 flex items-center justify-center text-rds-gold mb-6">
+                            <i data-lucide="book-open" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl text-white mb-3 group-hover:text-rds-gold transition-colors">Learn</h3>
+                        <p class="text-sm text-rds-ivory/75 font-light leading-relaxed mb-6 flex-1">
+                            Educational guides on koi fish care, biological filtration, water quality, bonsai care, and pond design.
+                        </p>
+                        <span class="inline-flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-rds-gold">
+                            <span>Explore Guides</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </span>
                     </a>
-                    <a href="contact.html" class="what-we-do__card p-8 group">
-                        <h3 class="font-serif text-xl mb-3">Contact</h3>
-                        <p class="font-light leading-relaxed opacity-90">Get in touch about your next pond or landscape project.</p>
+
+                    <a href="contact.html" class="reveal-item group p-8 bg-rds-forest/75 border border-rds-gold/25 hover:border-rds-gold transition-all flex flex-col">
+                        <div class="w-11 h-11 rounded-full bg-rds-emerald border border-rds-gold/40 flex items-center justify-center text-rds-gold mb-6">
+                            <i data-lucide="mail" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl text-white mb-3 group-hover:text-rds-gold transition-colors">Contact</h3>
+                        <p class="text-sm text-rds-ivory/75 font-light leading-relaxed mb-6 flex-1">
+                            Get in touch with our Metro Manila team to discuss your custom pond, filtration upgrade, or garden project.
+                        </p>
+                        <span class="inline-flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-rds-gold">
+                            <span>Get in Touch</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </span>
                     </a>
                 </div>
             </div>
         </section>
     </main>
 
-    <footer class="bg-gray-100 pt-16 pb-12 px-8 flex flex-col items-center border-t border-gray-200">
-        <img src="assets/rds-banner.webp" alt="RDS Koi and Bonsai Center banner" class="max-w-2xl w-full h-auto object-contain mb-12 shadow-sm">
-        <div class="text-center font-light text-gray-600 text-sm">
-            <p class="mb-2">Metro Manila, Philippines</p>
-            <p class="mb-4">Professional Custom Pond Construction & Maintenance</p>
-            <p class="mb-2">
-                <a href="mailto:rdskoiandbonsaicenter@gmail.com" class="text-rds-green underline underline-offset-4 break-all">rdskoiandbonsaicenter@gmail.com</a>
-            </p>
-            <p class="mb-8">
-                <a href="https://web.facebook.com/rdskoiandbonsai" class="text-rds-green underline underline-offset-4" target="_blank" rel="noopener noreferrer">Follow us on Facebook</a>
-            </p>
-            <p>&copy; 2026 RDS Koi and Bonsai Center. All Rights Reserved.</p>
+    <!-- SOPHISTICATED DARK FOREST GREEN FOOTER -->
+    <footer class="bg-rds-forest text-rds-ivory pt-20 pb-12 px-6 md:px-16 lg:px-24 border-t border-rds-gold/30">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 pb-14 border-b border-rds-gold/20">
+                <div class="lg:col-span-4">
+                    <div class="flex items-center gap-4 mb-5">
+                        <img src="assets/rds-logo.webp" alt="RDS Koi and Bonsai Center Logo" class="h-14 w-14 rounded-full object-cover border border-rds-gold/50 bg-white">
+                        <div>
+                            <p class="font-serif text-xl tracking-[0.12em] text-white">RDS KOI &amp; BONSAI</p>
+                            <p class="text-[11px] uppercase tracking-[0.22em] text-rds-gold">Est. 2018 · Metro Manila</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-rds-ivory/70 font-light leading-relaxed max-w-sm">
+                        Custom koi pond construction, biological filtration systems, professional aquaculture, bonsai, and landscape architecture across the Philippines.
+                    </p>
+                </div>
+
+                <div class="lg:col-span-2">
+                    <h3 class="text-xs uppercase tracking-[0.22em] text-rds-gold font-semibold mb-5">Quick Links</h3>
+                    <ul class="space-y-3 text-sm font-light text-rds-ivory/80">
+                        <li><a href="index.html" class="hover:text-rds-gold transition-colors">Home</a></li>
+                        <li><a href="services.html" class="hover:text-rds-gold transition-colors">Services</a></li>
+                        <li><a href="portfolio.html" class="hover:text-rds-gold transition-colors">Portfolio</a></li>
+                        <li><a href="learn/index.html" class="hover:text-rds-gold transition-colors">Learn</a></li>
+                        <li><a href="about.html" class="hover:text-rds-gold transition-colors">About</a></li>
+                        <li><a href="contact.html" class="hover:text-rds-gold transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="lg:col-span-3">
+                    <h3 class="text-xs uppercase tracking-[0.22em] text-rds-gold font-semibold mb-5">Services</h3>
+                    <ul class="space-y-3 text-sm font-light text-rds-ivory/80">
+                        <li><a href="services.html#custom-ponds" class="hover:text-rds-gold transition-colors">Custom Koi Pond Construction</a></li>
+                        <li><a href="services.html#filtration-systems" class="hover:text-rds-gold transition-colors">Biological Filtration Systems</a></li>
+                        <li><a href="services.html#maintenance" class="hover:text-rds-gold transition-colors">Pond Renovation &amp; Maintenance</a></li>
+                        <li><a href="services.html#water-features-pools" class="hover:text-rds-gold transition-colors">Water Features &amp; Pools</a></li>
+                        <li><a href="services.html#landscape-construction" class="hover:text-rds-gold transition-colors">Landscape Design &amp; Construction</a></li>
+                        <li><a href="services.html#bonsai-landscaping" class="hover:text-rds-gold transition-colors">Bonsai &amp; Garden Landscaping</a></li>
+                    </ul>
+                </div>
+
+                <div class="lg:col-span-3">
+                    <h3 class="text-xs uppercase tracking-[0.22em] text-rds-gold font-semibold mb-5">Contact</h3>
+                    <ul class="space-y-3 text-sm font-light text-rds-ivory/80">
+                        <li>Metro Manila, Philippines</li>
+                        <li>
+                            <a href="mailto:rdskoiandbonsaicenter@gmail.com" class="text-rds-gold underline underline-offset-4 break-all hover:text-white transition-colors">rdskoiandbonsaicenter@gmail.com</a>
+                        </li>
+                        <li class="pt-2">
+                            <a href="https://web.facebook.com/rdskoiandbonsai" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 border border-rds-gold/40 text-xs uppercase tracking-[0.16em] text-rds-ivory hover:border-rds-gold hover:text-rds-gold transition-colors">
+                                <i data-lucide="facebook" class="w-4 h-4 text-rds-gold"></i>
+                                <span>Follow on Facebook</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-rds-ivory/55 font-light">
+                <p>&copy; 2026 RDS Koi and Bonsai Center. All Rights Reserved.</p>
+                <p>Serving Metro Manila &amp; Clients Across the Philippines</p>
+            </div>
         </div>
     </footer>
 
-    <script src="js/site.js"></script>
+    <!-- Scripts: Lucide, GSAP + ScrollTrigger, Site JS, 3D Koi Pond -->
+    <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="js/site.js" defer></script>
+    <script type="module">
+        import { initKoiPonds } from './js/koi-pond-3d.js';
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', initKoiPonds);
+        } else {
+            initKoiPonds();
+        }
+    </script>
 </body>
 </html>
