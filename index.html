@@ -15,9 +15,11 @@
     <meta property="og:image" content="assets/rds-banner.webp">
     <link rel="preload" as="image" href="assets/main-image.webp">
 
-    <!-- Fonts -->
+    <!-- Fonts & CDN Preconnects -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="preconnect" href="https://unpkg.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 
     <!-- Tailwind CSS -->
@@ -118,18 +120,18 @@
                     <div id="hero-pond-canvas" class="pond-canvas-wrap"></div>
                 </div>
 
-                <!-- Slide 2: Real Place Background (Luxury Private Residence) -->
+                <!-- Slide 2: Real Place Background (Luxury Private Residence - lazy loaded) -->
                 <div class="hero-slide hero-slide--photo"
                      data-slide-type="photo"
                      data-caption="Luxury Private Residence · Custom Koi Pavilion"
-                     style="background-image: url('assets/projects/luxury-residences/luxury-residences-1.webp');"
+                     data-bg="assets/projects/luxury-residences/luxury-residences-1.webp"
                      aria-hidden="true"></div>
 
-                <!-- Slide 3: Real Place Background (Hundred Islands National Park) -->
+                <!-- Slide 3: Real Place Background (Hundred Islands National Park - lazy loaded) -->
                 <div class="hero-slide hero-slide--photo"
                      data-slide-type="photo"
                      data-caption="Hundred Islands National Park · Alaminos City"
-                     style="background-image: url('assets/projects/hundred-islands/hundred-islands-1.webp');"
+                     data-bg="assets/projects/hundred-islands/hundred-islands-1.webp"
                      aria-hidden="true"></div>
             </div>
 
@@ -444,12 +446,40 @@
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
     <script src="js/site.js" defer></script>
     <script type="module">
-        import { initKoiPonds } from './js/koi-pond-3d.js';
-        if (document.readyState === 'loading') {
-            document.addEventListener('DOMContentLoaded', initKoiPonds);
-        } else {
-            initKoiPonds();
+        // Dynamically load Three.js + 3D Koi Pond after initial paint or when 3D pond is opened/scrolled near
+        let pondBooted = false;
+        async function boot3DPonds() {
+            if (pondBooted) return;
+            pondBooted = true;
+            const mod = await import('./js/koi-pond-3d.js');
+            mod.initKoiPonds();
         }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            const pondSlideBtn = document.querySelector('[data-hero-slide="1"]');
+            const showcaseEl = document.getElementById('showcase-3d');
+
+            if (pondSlideBtn) {
+                pondSlideBtn.addEventListener('click', boot3DPonds, { once: true });
+            }
+
+            if (showcaseEl && 'IntersectionObserver' in window) {
+                const io = new IntersectionObserver((entries) => {
+                    if (entries.some((e) => e.isIntersecting)) {
+                        io.disconnect();
+                        boot3DPonds();
+                    }
+                }, { rootMargin: '400px 0px' });
+                io.observe(showcaseEl);
+            }
+
+            // Prefetch/boot gently when browser is idle so auto-carousel to Slide 1 is smooth
+            if ('requestIdleCallback' in window) {
+                requestIdleCallback(() => setTimeout(boot3DPonds, 1200), { timeout: 3500 });
+            } else {
+                setTimeout(boot3DPonds, 2200);
+            }
+        });
     </script>
 </body>
 </html>

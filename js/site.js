@@ -73,9 +73,21 @@ document.addEventListener('DOMContentLoaded', () => {
         if (activeIdx < 0) activeIdx = 0;
         let autoTimer = null;
 
+        function applySlideBg(slide) {
+            if (!slide) return;
+            const bgUrl = slide.dataset.bg;
+            if (bgUrl && !slide.style.backgroundImage) {
+                slide.style.backgroundImage = `url('${bgUrl}')`;
+            }
+        }
+
         function goToSlide(idx, userInitiated = false) {
             if (!slides.length) return;
             activeIdx = (idx + slides.length) % slides.length;
+
+            // Load current slide and gently preload the next slide
+            applySlideBg(slides[activeIdx]);
+            applySlideBg(slides[(activeIdx + 1) % slides.length]);
 
             slides.forEach((slide, i) => {
                 const isActive = i === activeIdx;

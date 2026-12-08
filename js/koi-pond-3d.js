@@ -21,10 +21,10 @@ function isWebGLAvailable() {
     }
 }
 
-function createKoiTexture(varietyKey, seed = 1) {
+function createKoiTexture(varietyKey, seed = 1, compact = false) {
     const cfg = VARIETY_CONFIGS[varietyKey] || VARIETY_CONFIGS.kohaku;
-    const width = 512;
-    const height = 256;
+    const width = compact ? 256 : 512;
+    const height = compact ? 128 : 256;
     const canvas = document.createElement('canvas');
     canvas.width = width;
     canvas.height = height;
@@ -198,7 +198,7 @@ function buildProceduralKoi(varietyKey, seed, scale = 1, highDetail = true) {
     bodyGeo.computeVertexNormals();
 
     const baseBodyPos = new Float32Array(positions);
-    const texture = createKoiTexture(varietyKey, seed);
+    const texture = createKoiTexture(varietyKey, seed, !highDetail);
     const cfg = VARIETY_CONFIGS[varietyKey] || VARIETY_CONFIGS.kohaku;
 
     const bodyMat = new THREE.MeshStandardMaterial({
@@ -779,7 +779,7 @@ export class KoiPond3D {
         this.disposables.push(pGeo, pMat);
 
         // 8. Water Surface Plane with Ripple Shader
-        const waterSegs = this.isMobile ? 42 : 72;
+        const waterSegs = this.isMobile ? 28 : 64;
         const waterGeo = new THREE.PlaneGeometry(13.5, 13.5, waterSegs, waterSegs);
         waterGeo.rotateX(-Math.PI * 0.5);
         this.waterMat = createPondWaterMaterial();
@@ -1196,7 +1196,30 @@ export function initKoiPonds() {
 
     const heroCanvas = document.getElementById('hero-pond-canvas');
     if (heroCanvas) {
-        instances.push(new KoiPond3D(heroCanvas, { mode: 'hero' }));
+        let heroInstance = null;
+        const heroSlide = heroCanvas.closest('.hero-slide');
+
+        const mountHero = () => {
+            if (heroInstance) return;
+            heroInstance = new KoiPond3D(heroCanvas, { mode: 'hero' });
+            instances.push(heroInstance);
+        };
+
+        if (!heroSlide || heroSlide.classList.contains('is-active')) {
+            mountHero();
+        } else {
+            // Observe slide activation so mobile never compiles Hero WebGL until Slide 1 is opened
+            const slideObs = new MutationObserver(() => {
+                const isSlideActive = heroSlide.classList.contains('is-active');
+                if (isSlideActive && !heroInstance) {
+                    mountHero();
+                }
+                if (heroInstance) {
+                    heroInstance.isVisible = isSlideActive;
+                }
+            });
+            slideObs.observe(heroSlide, { attributes: true, attributeFilter: ['class'] });
+        }
     }
 
     const showcaseCanvas = document.getElementById('showcase-pond-canvas');
@@ -1244,7 +1267,7 @@ export function initKoiPonds() {
                         mountShowcase();
                     }
                 },
-                { rootMargin: '320px 0px' }
+                { rootMargin: '250px 0px' }
             );
             lazyObs.observe(showcaseCanvas);
         } else {
